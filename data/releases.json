@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T08:37:59.373Z",
+  "updatedAt": "2026-12-01T02:28:45.926Z",
   "sources": [
     "https://registry.npmjs.org",
     "https://api.npmjs.org/downloads",
@@ -97,15 +97,15 @@
       "bump": "patch",
       "prereleases": [
         {
-          "version": "0.0.0-experimental-edae846a-20261125",
-          "publishedAt": "2026-11-26T16:24:52.337Z",
+          "version": "0.0.0-experimental-a1612768-20261130",
+          "publishedAt": "2026-11-30T16:21:12.595Z",
           "tags": [
             "experimental"
           ]
         },
         {
-          "version": "19.3.0-canary-edae846a-20261125",
-          "publishedAt": "2026-11-26T16:19:14.609Z",
+          "version": "19.3.0-canary-a1612768-20261130",
+          "publishedAt": "2026-11-30T16:19:19.260Z",
           "tags": [
             "canary"
           ]
@@ -121,12 +121,12 @@
           "publishedAt": "2026-05-08T16:43:16.457Z"
         },
         "canary": {
-          "version": "19.3.0-canary-edae846a-20261125",
-          "publishedAt": "2026-11-26T16:19:14.609Z"
+          "version": "19.3.0-canary-a1612768-20261130",
+          "publishedAt": "2026-11-30T16:19:19.260Z"
         },
         "experimental": {
-          "version": "0.0.0-experimental-edae846a-20261125",
-          "publishedAt": "2026-11-26T16:24:52.337Z"
+          "version": "0.0.0-experimental-a1612768-20261130",
+          "publishedAt": "2026-11-30T16:21:12.595Z"
         },
         "rc": {
           "version": "19.0.0-rc.1",
@@ -159,15 +159,15 @@
       "bump": "patch",
       "prereleases": [
         {
-          "version": "0.0.0-experimental-edae846a-20261125",
-          "publishedAt": "2026-11-26T16:24:07.428Z",
+          "version": "0.0.0-experimental-a1612768-20261130",
+          "publishedAt": "2026-11-30T16:23:59.891Z",
           "tags": [
             "experimental"
           ]
         },
         {
-          "version": "19.3.0-canary-edae846a-20261125",
-          "publishedAt": "2026-11-26T16:20:54.448Z",
+          "version": "19.3.0-canary-a1612768-20261130",
+          "publishedAt": "2026-11-30T16:20:55.939Z",
           "tags": [
             "canary"
           ]
@@ -183,12 +183,12 @@
           "publishedAt": "2026-05-08T16:43:27.237Z"
         },
         "canary": {
-          "version": "19.3.0-canary-edae846a-20261125",
-          "publishedAt": "2026-11-26T16:20:54.448Z"
+          "version": "19.3.0-canary-a1612768-20261130",
+          "publishedAt": "2026-11-30T16:20:55.939Z"
         },
         "experimental": {
-          "version": "0.0.0-experimental-edae846a-20261125",
-          "publishedAt": "2026-11-26T16:24:07.428Z"
+          "version": "0.0.0-experimental-a1612768-20261130",
+          "publishedAt": "2026-11-30T16:23:59.891Z"
         },
         "rc": {
           "version": "19.0.0-rc.1",
@@ -221,8 +221,8 @@
       "bump": "patch",
       "prereleases": [
         {
-          "version": "0.89.0-rc.3",
-          "publishedAt": "2026-11-23T23:35:55.747Z",
+          "version": "0.89.0-rc.4",
+          "publishedAt": "2026-11-30T23:33:20.940Z",
           "tags": [
             "next"
           ]
@@ -234,8 +234,8 @@
           "publishedAt": "2026-10-27T14:43:35.156Z"
         },
         "next": {
-          "version": "0.89.0-rc.3",
-          "publishedAt": "2026-11-23T23:35:55.747Z"
+          "version": "0.89.0-rc.4",
+          "publishedAt": "2026-11-30T23:33:20.940Z"
         }
       },
       "weeklyDownloads": 20865109,
@@ -287,17 +287,17 @@
       "bump": "patch",
       "prereleases": [
         {
-          "version": "16.5.0-canary.73",
-          "publishedAt": "2026-11-29T23:59:49.334Z",
+          "version": "16.5.0-rc.1",
+          "publishedAt": "2026-11-30T21:01:57.948Z",
           "tags": [
-            "canary"
+            "rc"
           ]
         },
         {
-          "version": "16.5.0-rc.0",
-          "publishedAt": "2026-11-28T16:28:19.423Z",
+          "version": "16.5.0-canary.75",
+          "publishedAt": "2026-11-30T16:52:29.762Z",
           "tags": [
-            "rc"
+            "canary"
           ]
         }
       ],
@@ -307,12 +307,12 @@
           "publishedAt": "2026-11-09T20:33:38.821Z"
         },
         "canary": {
-          "version": "16.5.0-canary.73",
-          "publishedAt": "2026-11-29T23:59:49.334Z"
+          "version": "16.5.0-canary.75",
+          "publishedAt": "2026-11-30T16:52:29.762Z"
         },
         "rc": {
-          "version": "16.5.0-rc.0",
-          "publishedAt": "2026-11-28T16:28:19.423Z"
+          "version": "16.5.0-rc.1",
+          "publishedAt": "2026-11-30T21:01:57.948Z"
         },
         "beta": {
           "version": "16.0.0-beta.0",
@@ -1110,15 +1110,15 @@
       "bump": "patch",
       "prereleases": [
         {
-          "version": "0.0.0-experimental-edae846a-20261125",
-          "publishedAt": "2026-11-26T16:21:36.233Z",
+          "version": "0.0.0-experimental-a1612768-20261130",
+          "publishedAt": "2026-11-30T16:20:59.491Z",
           "tags": [
             "experimental"
           ]
         },
         {
-          "version": "7.1.1-canary-edae846a-20261125",
-          "publishedAt": "2026-11-26T16:20:21.106Z",
+          "version": "7.1.1-canary-a1612768-20261130",
+          "publishedAt": "2026-11-30T16:19:27.249Z",
           "tags": [
             "canary"
           ]
@@ -1141,12 +1141,12 @@
           "publishedAt": "2026-05-08T16:43:06.991Z"
         },
         "canary": {
-          "version": "7.1.1-canary-edae846a-20261125",
-          "publishedAt": "2026-11-26T16:20:21.106Z"
+          "version": "7.1.1-canary-a1612768-20261130",
+          "publishedAt": "2026-11-30T16:19:27.249Z"
         },
         "experimental": {
-          "version": "0.0.0-experimental-edae846a-20261125",
-          "publishedAt": "2026-11-26T16:21:36.233Z"
+          "version": "0.0.0-experimental-a1612768-20261130",
+          "publishedAt": "2026-11-30T16:20:59.491Z"
         },
         "rc": {
           "version": "6.0.0-rc.2",
