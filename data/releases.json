@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T20:57:39.059Z",
+  "updatedAt": "2026-12-05T07:58:40.058Z",
   "sources": [
     "https://registry.npmjs.org",
     "https://api.npmjs.org/downloads",
@@ -287,8 +287,8 @@
       "bump": "minor",
       "prereleases": [
         {
-          "version": "16.6.0-canary.3",
-          "publishedAt": "2026-12-04T13:36:40.938Z",
+          "version": "16.6.0-canary.4",
+          "publishedAt": "2026-12-04T23:55:10.182Z",
           "tags": [
             "canary"
           ]
@@ -300,8 +300,8 @@
           "publishedAt": "2026-12-02T16:09:24.187Z"
         },
         "canary": {
-          "version": "16.6.0-canary.3",
-          "publishedAt": "2026-12-04T13:36:40.938Z"
+          "version": "16.6.0-canary.4",
+          "publishedAt": "2026-12-04T23:55:10.182Z"
         },
         "rc": {
           "version": "16.5.0-rc.6",
@@ -842,27 +842,19 @@
       "npmUrl": "https://www.npmjs.com/package/@radix-ui/react-dialog",
       "repoUrl": "https://github.com/radix-ui/primitives",
       "latest": {
+        "version": "1.3.2",
+        "publishedAt": "2026-12-04T21:47:16.898Z"
+      },
+      "previous": {
         "version": "1.3.1",
         "publishedAt": "2026-10-12T21:03:50.186Z"
       },
-      "previous": {
-        "version": "1.3.0",
-        "publishedAt": "2026-10-12T00:47:44.694Z"
-      },
       "bump": "patch",
-      "prereleases": [
-        {
-          "version": "1.3.2-rc.1796411593667",
-          "publishedAt": "2026-12-04T19:16:19.825Z",
-          "tags": [
-            "next"
-          ]
-        }
-      ],
+      "prereleases": [],
       "distTags": {
         "latest": {
-          "version": "1.3.1",
-          "publishedAt": "2026-10-12T21:03:50.186Z"
+          "version": "1.3.2",
+          "publishedAt": "2026-12-04T21:47:16.898Z"
         },
         "next": {
           "version": "1.3.2-rc.1796411593667",
@@ -1246,6 +1238,14 @@
     }
   },
   "recent": [
+    {
+      "name": "@radix-ui/react-dialog",
+      "group": "forms-ui",
+      "version": "1.3.2",
+      "publishedAt": "2026-12-04T21:47:16.898Z",
+      "bump": "patch",
+      "url": "https://github.com/radix-ui/primitives/blob/HEAD/packages/react/dialog/CHANGELOG.md"
+    },
     {
       "name": "motion",
       "group": "forms-ui",
@@ -1637,14 +1637,6 @@
       "publishedAt": "2026-11-11T02:49:46.387Z",
       "bump": "patch",
       "url": "https://www.npmjs.com/package/vite/v/8.3.8"
-    },
-    {
-      "name": "astro",
-      "group": "frameworks",
-      "version": "7.4.10",
-      "publishedAt": "2026-11-10T20:11:04.461Z",
-      "bump": "patch",
-      "url": "https://www.npmjs.com/package/astro/v/7.4.10"
     }
   ]
 }
