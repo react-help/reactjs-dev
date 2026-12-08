@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T08:28:51.771Z",
+  "updatedAt": "2026-12-08T02:14:03.390Z",
   "sources": [
     "https://registry.npmjs.org",
     "https://api.npmjs.org/downloads",
@@ -97,15 +97,15 @@
       "bump": "patch",
       "prereleases": [
         {
-          "version": "0.0.0-experimental-1b7f0e29-20261204",
-          "publishedAt": "2026-12-04T16:25:29.919Z",
+          "version": "0.0.0-experimental-ce9bb343-20261207",
+          "publishedAt": "2026-12-07T16:20:33.259Z",
           "tags": [
             "experimental"
           ]
         },
         {
-          "version": "19.3.0-canary-1b7f0e29-20261204",
-          "publishedAt": "2026-12-04T16:23:10.430Z",
+          "version": "19.3.0-canary-ce9bb343-20261207",
+          "publishedAt": "2026-12-07T16:19:51.668Z",
           "tags": [
             "canary"
           ]
@@ -121,12 +121,12 @@
           "publishedAt": "2026-05-08T16:43:16.457Z"
         },
         "canary": {
-          "version": "19.3.0-canary-1b7f0e29-20261204",
-          "publishedAt": "2026-12-04T16:23:10.430Z"
+          "version": "19.3.0-canary-ce9bb343-20261207",
+          "publishedAt": "2026-12-07T16:19:51.668Z"
         },
         "experimental": {
-          "version": "0.0.0-experimental-1b7f0e29-20261204",
-          "publishedAt": "2026-12-04T16:25:29.919Z"
+          "version": "0.0.0-experimental-ce9bb343-20261207",
+          "publishedAt": "2026-12-07T16:20:33.259Z"
         },
         "rc": {
           "version": "19.0.0-rc.1",
@@ -159,15 +159,15 @@
       "bump": "patch",
       "prereleases": [
         {
-          "version": "0.0.0-experimental-1b7f0e29-20261204",
-          "publishedAt": "2026-12-04T16:26:15.828Z",
+          "version": "0.0.0-experimental-ce9bb343-20261207",
+          "publishedAt": "2026-12-07T16:22:37.219Z",
           "tags": [
             "experimental"
           ]
         },
         {
-          "version": "19.3.0-canary-1b7f0e29-20261204",
-          "publishedAt": "2026-12-04T16:24:44.977Z",
+          "version": "19.3.0-canary-ce9bb343-20261207",
+          "publishedAt": "2026-12-07T16:21:05.620Z",
           "tags": [
             "canary"
           ]
@@ -183,12 +183,12 @@
           "publishedAt": "2026-05-08T16:43:27.237Z"
         },
         "canary": {
-          "version": "19.3.0-canary-1b7f0e29-20261204",
-          "publishedAt": "2026-12-04T16:24:44.977Z"
+          "version": "19.3.0-canary-ce9bb343-20261207",
+          "publishedAt": "2026-12-07T16:21:05.620Z"
         },
         "experimental": {
-          "version": "0.0.0-experimental-1b7f0e29-20261204",
-          "publishedAt": "2026-12-04T16:26:15.828Z"
+          "version": "0.0.0-experimental-ce9bb343-20261207",
+          "publishedAt": "2026-12-07T16:22:37.219Z"
         },
         "rc": {
           "version": "19.0.0-rc.1",
@@ -211,27 +211,19 @@
       "npmUrl": "https://www.npmjs.com/package/react-native",
       "repoUrl": "https://github.com/react/react-native",
       "latest": {
+        "version": "0.88.2",
+        "publishedAt": "2026-12-07T14:55:31.298Z"
+      },
+      "previous": {
         "version": "0.88.1",
         "publishedAt": "2026-10-27T14:43:35.156Z"
       },
-      "previous": {
-        "version": "0.88.0",
-        "publishedAt": "2026-10-15T14:08:56.115Z"
-      },
       "bump": "patch",
-      "prereleases": [
-        {
-          "version": "0.89.0-rc.5",
-          "publishedAt": "2026-12-03T13:20:40.959Z",
-          "tags": [
-            "next"
-          ]
-        }
-      ],
+      "prereleases": [],
       "distTags": {
         "latest": {
-          "version": "0.88.1",
-          "publishedAt": "2026-10-27T14:43:35.156Z"
+          "version": "0.88.2",
+          "publishedAt": "2026-12-07T14:55:31.298Z"
         },
         "next": {
           "version": "0.89.0-rc.5",
@@ -241,7 +233,7 @@
       "weeklyDownloads": 23665507,
       "releaseNotes": {
         "kind": "release",
-        "url": "https://github.com/react/react-native/releases/tag/v0.88.1"
+        "url": "https://github.com/react/react-native/releases/tag/v0.88.2"
       }
     },
     "@types/react": {
@@ -277,18 +269,18 @@
       "npmUrl": "https://www.npmjs.com/package/next",
       "repoUrl": "https://github.com/vercel/next.js",
       "latest": {
+        "version": "16.5.1",
+        "publishedAt": "2026-12-07T13:04:29.195Z"
+      },
+      "previous": {
         "version": "16.5.0",
         "publishedAt": "2026-12-02T16:09:24.187Z"
       },
-      "previous": {
-        "version": "16.4.6",
-        "publishedAt": "2026-11-09T20:33:38.821Z"
-      },
-      "bump": "minor",
+      "bump": "patch",
       "prereleases": [
         {
-          "version": "16.6.0-canary.6",
-          "publishedAt": "2026-12-06T23:58:11.741Z",
+          "version": "16.6.0-canary.9",
+          "publishedAt": "2026-12-08T00:00:18.584Z",
           "tags": [
             "canary"
           ]
@@ -296,12 +288,12 @@
       ],
       "distTags": {
         "latest": {
-          "version": "16.5.0",
-          "publishedAt": "2026-12-02T16:09:24.187Z"
+          "version": "16.5.1",
+          "publishedAt": "2026-12-07T13:04:29.195Z"
         },
         "canary": {
-          "version": "16.6.0-canary.6",
-          "publishedAt": "2026-12-06T23:58:11.741Z"
+          "version": "16.6.0-canary.9",
+          "publishedAt": "2026-12-08T00:00:18.584Z"
         },
         "rc": {
           "version": "16.5.0-rc.6",
@@ -314,8 +306,8 @@
       },
       "weeklyDownloads": 93057402,
       "releaseNotes": {
-        "kind": "release",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0"
+        "kind": "tag",
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.5.1"
       }
     },
     "expo": {
@@ -597,7 +589,15 @@
         "publishedAt": "2026-11-09T23:33:42.119Z"
       },
       "bump": "patch",
-      "prereleases": [],
+      "prereleases": [
+        {
+          "version": "4.4.0-alpha.2",
+          "publishedAt": "2026-12-08T00:00:35.486Z",
+          "tags": [
+            "alpha"
+          ]
+        }
+      ],
       "distTags": {
         "latest": {
           "version": "4.3.9",
@@ -616,8 +616,8 @@
           "publishedAt": "2025-12-23T13:10:00.365Z"
         },
         "alpha": {
-          "version": "4.4.0-alpha.1",
-          "publishedAt": "2026-11-13T04:54:20.379Z"
+          "version": "4.4.0-alpha.2",
+          "publishedAt": "2026-12-08T00:00:35.486Z"
         }
       },
       "weeklyDownloads": 9359275,
@@ -842,23 +842,23 @@
       "npmUrl": "https://www.npmjs.com/package/@radix-ui/react-dialog",
       "repoUrl": "https://github.com/radix-ui/primitives",
       "latest": {
-        "version": "1.3.3",
-        "publishedAt": "2026-12-06T22:39:29.144Z"
+        "version": "1.3.4",
+        "publishedAt": "2026-12-07T20:10:52.060Z"
       },
       "previous": {
-        "version": "1.3.2",
-        "publishedAt": "2026-12-04T21:47:16.898Z"
+        "version": "1.3.3",
+        "publishedAt": "2026-12-06T22:39:29.144Z"
       },
       "bump": "patch",
       "prereleases": [],
       "distTags": {
         "latest": {
-          "version": "1.3.3",
-          "publishedAt": "2026-12-06T22:39:29.144Z"
+          "version": "1.3.4",
+          "publishedAt": "2026-12-07T20:10:52.060Z"
         },
         "next": {
-          "version": "1.3.3-rc.1796580794102",
-          "publishedAt": "2026-12-06T18:14:48.180Z"
+          "version": "1.3.4-rc.1796664915723",
+          "publishedAt": "2026-12-07T17:40:34.699Z"
         }
       },
       "weeklyDownloads": 104789443,
@@ -1078,17 +1078,17 @@
       "bump": "patch",
       "prereleases": [
         {
-          "version": "0.0.0-experimental-1b7f0e29-20261204",
-          "publishedAt": "2026-12-04T16:25:48.619Z",
+          "version": "7.1.1-canary-ce9bb343-20261207",
+          "publishedAt": "2026-12-07T16:21:38.380Z",
           "tags": [
-            "experimental"
+            "canary"
           ]
         },
         {
-          "version": "7.1.1-canary-1b7f0e29-20261204",
-          "publishedAt": "2026-12-04T16:23:48.053Z",
+          "version": "0.0.0-experimental-ce9bb343-20261207",
+          "publishedAt": "2026-12-07T16:21:12.895Z",
           "tags": [
-            "canary"
+            "experimental"
           ]
         },
         {
@@ -1109,12 +1109,12 @@
           "publishedAt": "2026-05-08T16:43:06.991Z"
         },
         "canary": {
-          "version": "7.1.1-canary-1b7f0e29-20261204",
-          "publishedAt": "2026-12-04T16:23:48.053Z"
+          "version": "7.1.1-canary-ce9bb343-20261207",
+          "publishedAt": "2026-12-07T16:21:38.380Z"
         },
         "experimental": {
-          "version": "0.0.0-experimental-1b7f0e29-20261204",
-          "publishedAt": "2026-12-04T16:25:48.619Z"
+          "version": "0.0.0-experimental-ce9bb343-20261207",
+          "publishedAt": "2026-12-07T16:21:12.895Z"
         },
         "rc": {
           "version": "6.0.0-rc.2",
@@ -1241,10 +1241,34 @@
     {
       "name": "@radix-ui/react-dialog",
       "group": "forms-ui",
+      "version": "1.3.4",
+      "publishedAt": "2026-12-07T20:10:52.060Z",
+      "bump": "patch",
+      "url": "https://github.com/radix-ui/primitives/blob/HEAD/packages/react/dialog/CHANGELOG.md"
+    },
+    {
+      "name": "react-native",
+      "group": "core",
+      "version": "0.88.2",
+      "publishedAt": "2026-12-07T14:55:31.298Z",
+      "bump": "patch",
+      "url": "https://github.com/react/react-native/releases/tag/v0.88.2"
+    },
+    {
+      "name": "next",
+      "group": "frameworks",
+      "version": "16.5.1",
+      "publishedAt": "2026-12-07T13:04:29.195Z",
+      "bump": "patch",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.1"
+    },
+    {
+      "name": "@radix-ui/react-dialog",
+      "group": "forms-ui",
       "version": "1.3.3",
       "publishedAt": "2026-12-06T22:39:29.144Z",
       "bump": "patch",
-      "url": "https://github.com/radix-ui/primitives/blob/HEAD/packages/react/dialog/CHANGELOG.md"
+      "url": "https://www.npmjs.com/package/@radix-ui/react-dialog/v/1.3.3"
     },
     {
       "name": "@react-navigation/native",
@@ -1340,7 +1364,7 @@
       "version": "16.5.0",
       "publishedAt": "2026-12-02T16:09:24.187Z",
       "bump": "minor",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.0"
+      "url": "https://www.npmjs.com/package/next/v/16.5.0"
     },
     {
       "name": "expo",
@@ -1613,30 +1637,6 @@
       "publishedAt": "2026-11-15T15:57:32.835Z",
       "bump": "patch",
       "url": "https://www.npmjs.com/package/@react-navigation/native/v/7.5.2"
-    },
-    {
-      "name": "astro",
-      "group": "frameworks",
-      "version": "7.4.12",
-      "publishedAt": "2026-11-13T19:02:02.073Z",
-      "bump": "patch",
-      "url": "https://www.npmjs.com/package/astro/v/7.4.12"
-    },
-    {
-      "name": "motion",
-      "group": "forms-ui",
-      "version": "14.14.0",
-      "publishedAt": "2026-11-13T14:49:15.222Z",
-      "bump": "minor",
-      "url": "https://www.npmjs.com/package/motion/v/14.14.0"
-    },
-    {
-      "name": "expo",
-      "group": "frameworks",
-      "version": "58.0.25",
-      "publishedAt": "2026-11-12T16:40:10.374Z",
-      "bump": "patch",
-      "url": "https://www.npmjs.com/package/expo/v/58.0.25"
     }
   ]
 }
