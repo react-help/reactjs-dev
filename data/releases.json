@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T11:38:08.322Z",
+  "updatedAt": "2026-12-10T03:16:32.231Z",
   "sources": [
     "https://registry.npmjs.org",
     "https://api.npmjs.org/downloads",
@@ -137,7 +137,7 @@
           "publishedAt": "2024-05-14T16:13:29.702Z"
         }
       },
-      "weeklyDownloads": 291185175,
+      "weeklyDownloads": 289373104,
       "releaseNotes": {
         "kind": "release",
         "url": "https://github.com/react/react/releases/tag/v19.3.1"
@@ -199,7 +199,7 @@
           "publishedAt": "2024-05-14T16:14:18.389Z"
         }
       },
-      "weeklyDownloads": 275465014,
+      "weeklyDownloads": 273888588,
       "releaseNotes": {
         "kind": "release",
         "url": "https://github.com/react/react/releases/tag/v19.3.1"
@@ -211,29 +211,29 @@
       "npmUrl": "https://www.npmjs.com/package/react-native",
       "repoUrl": "https://github.com/react/react-native",
       "latest": {
+        "version": "0.89.0",
+        "publishedAt": "2026-12-09T15:09:40.769Z"
+      },
+      "previous": {
         "version": "0.88.2",
         "publishedAt": "2026-12-07T14:55:31.298Z"
       },
-      "previous": {
-        "version": "0.88.1",
-        "publishedAt": "2026-10-27T14:43:35.156Z"
-      },
-      "bump": "patch",
+      "bump": "major",
       "prereleases": [],
       "distTags": {
         "latest": {
-          "version": "0.88.2",
-          "publishedAt": "2026-12-07T14:55:31.298Z"
+          "version": "0.89.0",
+          "publishedAt": "2026-12-09T15:09:40.769Z"
         },
         "next": {
           "version": "0.89.0-rc.5",
           "publishedAt": "2026-12-03T13:20:40.959Z"
         }
       },
-      "weeklyDownloads": 23745780,
+      "weeklyDownloads": 23362219,
       "releaseNotes": {
         "kind": "release",
-        "url": "https://github.com/react/react-native/releases/tag/v0.88.2"
+        "url": "https://github.com/react/react-native/releases/tag/v0.89.0"
       }
     },
     "@types/react": {
@@ -257,7 +257,7 @@
           "publishedAt": "2026-11-25T14:37:51.670Z"
         }
       },
-      "weeklyDownloads": 265232803,
+      "weeklyDownloads": 263441464,
       "releaseNotes": {
         "kind": "npm",
         "url": "https://www.npmjs.com/package/@types/react?activeTab=versions"
@@ -279,8 +279,8 @@
       "bump": "patch",
       "prereleases": [
         {
-          "version": "16.6.0-canary.10",
-          "publishedAt": "2026-12-08T23:59:33.123Z",
+          "version": "16.6.0-canary.11",
+          "publishedAt": "2026-12-09T23:58:10.993Z",
           "tags": [
             "canary"
           ]
@@ -292,8 +292,8 @@
           "publishedAt": "2026-12-07T13:04:29.195Z"
         },
         "canary": {
-          "version": "16.6.0-canary.10",
-          "publishedAt": "2026-12-08T23:59:33.123Z"
+          "version": "16.6.0-canary.11",
+          "publishedAt": "2026-12-09T23:58:10.993Z"
         },
         "rc": {
           "version": "16.5.0-rc.6",
@@ -304,7 +304,7 @@
           "publishedAt": "2025-10-10T02:56:20.701Z"
         }
       },
-      "weeklyDownloads": 93968793,
+      "weeklyDownloads": 93121821,
       "releaseNotes": {
         "kind": "tag",
         "url": "https://github.com/vercel/next.js/releases/tag/v16.5.1"
@@ -324,22 +324,30 @@
         "publishedAt": "2026-12-02T15:47:58.396Z"
       },
       "bump": "patch",
-      "prereleases": [],
+      "prereleases": [
+        {
+          "version": "59.0.0",
+          "publishedAt": "2026-12-09T22:27:37.919Z",
+          "tags": [
+            "next"
+          ]
+        }
+      ],
       "distTags": {
         "latest": {
           "version": "58.1.2",
           "publishedAt": "2026-12-08T23:56:01.888Z"
         },
         "next": {
-          "version": "58.0.11",
-          "publishedAt": "2026-10-15T19:40:12.002Z"
+          "version": "59.0.0",
+          "publishedAt": "2026-12-09T22:27:37.919Z"
         },
         "canary": {
           "version": "59.0.0-canary-20261202212253-0a54c1b2aa55839ae9b668e6412fa888ee8e7ac9",
           "publishedAt": "2026-12-02T22:21:06.771Z"
         }
       },
-      "weeklyDownloads": 18923752,
+      "weeklyDownloads": 18621438,
       "releaseNotes": {
         "kind": "release",
         "url": "https://github.com/expo/expo/releases/tag/expo%4058.1.2"
@@ -378,7 +386,7 @@
           "publishedAt": "2026-06-08T17:04:56.184Z"
         }
       },
-      "weeklyDownloads": 13585646,
+      "weeklyDownloads": 13499060,
       "releaseNotes": {
         "kind": "release",
         "url": "https://github.com/withastro/astro/releases/tag/astro%407.4.14"
@@ -413,7 +421,7 @@
           "publishedAt": "2024-09-04T09:15:20.820Z"
         }
       },
-      "weeklyDownloads": 312239098,
+      "weeklyDownloads": 310710837,
       "releaseNotes": {
         "kind": "release",
         "url": "https://github.com/vitejs/vite/releases/tag/v8.4.2"
@@ -425,29 +433,29 @@
       "npmUrl": "https://www.npmjs.com/package/react-router",
       "repoUrl": "https://github.com/remix-run/react-router",
       "latest": {
-        "version": "8.5.3",
-        "publishedAt": "2026-11-24T18:39:52.093Z"
+        "version": "8.5.4",
+        "publishedAt": "2026-12-09T19:28:14.228Z"
       },
       "previous": {
-        "version": "8.5.2",
-        "publishedAt": "2026-11-18T16:12:35.618Z"
+        "version": "8.5.3",
+        "publishedAt": "2026-11-24T18:39:52.093Z"
       },
       "bump": "patch",
       "prereleases": [],
       "distTags": {
         "latest": {
-          "version": "8.5.3",
-          "publishedAt": "2026-11-24T18:39:52.093Z"
+          "version": "8.5.4",
+          "publishedAt": "2026-12-09T19:28:14.228Z"
         },
         "experimental": {
           "version": "0.0.0-experimental-f1bb8ea3f",
           "publishedAt": "2026-10-14T20:57:50.677Z"
         }
       },
-      "weeklyDownloads": 86760809,
+      "weeklyDownloads": 85659237,
       "releaseNotes": {
         "kind": "release",
-        "url": "https://github.com/remix-run/react-router/releases/tag/react-router%408.5.3"
+        "url": "https://github.com/remix-run/react-router/releases/tag/react-router%408.5.4"
       }
     },
     "@tanstack/react-query": {
@@ -483,7 +491,7 @@
           "publishedAt": "2023-07-24T09:07:07.930Z"
         }
       },
-      "weeklyDownloads": 98326158,
+      "weeklyDownloads": 97536822,
       "releaseNotes": {
         "kind": "release",
         "url": "https://github.com/TanStack/query/releases/tag/%40tanstack/react-query%405.108.7"
@@ -518,7 +526,7 @@
           "publishedAt": "2025-09-22T01:27:44.255Z"
         }
       },
-      "weeklyDownloads": 33987541,
+      "weeklyDownloads": 33942758,
       "releaseNotes": {
         "kind": "release",
         "url": "https://github.com/TanStack/router/releases/tag/%40tanstack/react-router%401.171.0"
@@ -561,7 +569,7 @@
           "publishedAt": "2026-09-22T11:55:22.701Z"
         }
       },
-      "weeklyDownloads": 27984403,
+      "weeklyDownloads": 27879544,
       "releaseNotes": {
         "kind": "release",
         "url": "https://github.com/vercel/swr/releases/tag/v2.5.1"
@@ -612,7 +620,7 @@
           "publishedAt": "2026-12-08T00:00:35.486Z"
         }
       },
-      "weeklyDownloads": 9463435,
+      "weeklyDownloads": 9422871,
       "releaseNotes": {
         "kind": "release",
         "url": "https://github.com/apollographql/apollo-client/releases/tag/%40apollo/client%404.3.9"
@@ -639,7 +647,7 @@
           "publishedAt": "2026-11-06T14:07:48.019Z"
         }
       },
-      "weeklyDownloads": 101351696,
+      "weeklyDownloads": 100738630,
       "releaseNotes": {
         "kind": "release",
         "url": "https://github.com/pmndrs/zustand/releases/tag/v5.1.0"
@@ -682,7 +690,7 @@
           "publishedAt": "2023-05-16T14:09:15.407Z"
         }
       },
-      "weeklyDownloads": 54885069,
+      "weeklyDownloads": 54383776,
       "releaseNotes": {
         "kind": "release",
         "url": "https://github.com/reduxjs/redux-toolkit/releases/tag/v2.16.0"
@@ -709,7 +717,7 @@
           "publishedAt": "2026-12-01T12:44:51.042Z"
         }
       },
-      "weeklyDownloads": 11813925,
+      "weeklyDownloads": 11727957,
       "releaseNotes": {
         "kind": "release",
         "url": "https://github.com/pmndrs/jotai/releases/tag/v3.1.0"
@@ -740,7 +748,7 @@
           "publishedAt": "2024-08-18T13:35:09.679Z"
         }
       },
-      "weeklyDownloads": 3139841,
+      "weeklyDownloads": 3081613,
       "releaseNotes": {
         "kind": "release",
         "url": "https://github.com/pmndrs/valtio/releases/tag/v2.3.2"
@@ -779,7 +787,7 @@
           "publishedAt": "2025-10-04T01:49:07.476Z"
         }
       },
-      "weeklyDownloads": 70673218,
+      "weeklyDownloads": 70254743,
       "releaseNotes": {
         "kind": "release",
         "url": "https://github.com/react-hook-form/react-hook-form/releases/tag/v7.93.0"
@@ -822,7 +830,7 @@
           "publishedAt": "2021-12-11T14:03:21.576Z"
         }
       },
-      "weeklyDownloads": 42748397,
+      "weeklyDownloads": 42761967,
       "releaseNotes": {
         "kind": "changelog",
         "url": "https://github.com/motiondivision/motion/blob/HEAD/CHANGELOG.md"
@@ -842,18 +850,26 @@
         "publishedAt": "2026-12-06T22:39:29.144Z"
       },
       "bump": "patch",
-      "prereleases": [],
+      "prereleases": [
+        {
+          "version": "1.3.5-rc.1796854135686",
+          "publishedAt": "2026-12-09T22:11:30.434Z",
+          "tags": [
+            "next"
+          ]
+        }
+      ],
       "distTags": {
         "latest": {
           "version": "1.3.4",
           "publishedAt": "2026-12-07T20:10:52.060Z"
         },
         "next": {
-          "version": "1.3.4-rc.1796664915723",
-          "publishedAt": "2026-12-07T17:40:34.699Z"
+          "version": "1.3.5-rc.1796854135686",
+          "publishedAt": "2026-12-09T22:11:30.434Z"
         }
       },
-      "weeklyDownloads": 105653859,
+      "weeklyDownloads": 104581005,
       "releaseNotes": {
         "kind": "changelog",
         "url": "https://github.com/radix-ui/primitives/blob/HEAD/packages/react/dialog/CHANGELOG.md"
@@ -888,7 +904,7 @@
           "publishedAt": "2024-09-19T13:12:08.230Z"
         }
       },
-      "weeklyDownloads": 16176563,
+      "weeklyDownloads": 16120259,
       "releaseNotes": {
         "kind": "release",
         "url": "https://github.com/mui/material-ui/releases/tag/v9.6.0"
@@ -919,7 +935,7 @@
           "publishedAt": "2026-10-13T22:20:40.793Z"
         }
       },
-      "weeklyDownloads": 7650001,
+      "weeklyDownloads": 7547395,
       "releaseNotes": {
         "kind": "tag",
         "url": "https://github.com/react-navigation/react-navigation/releases/tag/%40react-navigation%2Fnative%407.5.3"
@@ -946,7 +962,7 @@
           "publishedAt": "2026-12-04T10:47:25.080Z"
         }
       },
-      "weeklyDownloads": 16012642,
+      "weeklyDownloads": 15868480,
       "releaseNotes": {
         "kind": "release",
         "url": "https://github.com/software-mansion/react-native-reanimated/releases/tag/4.8.1"
@@ -973,7 +989,7 @@
           "publishedAt": "2026-12-01T17:43:07.604Z"
         }
       },
-      "weeklyDownloads": 15694638,
+      "weeklyDownloads": 15593077,
       "releaseNotes": {
         "kind": "release",
         "url": "https://github.com/software-mansion/react-native-gesture-handler/releases/tag/v3.5.1"
@@ -1004,7 +1020,7 @@
           "publishedAt": "2026-11-24T16:13:18.850Z"
         }
       },
-      "weeklyDownloads": 16948169,
+      "weeklyDownloads": 16836045,
       "releaseNotes": {
         "kind": "release",
         "url": "https://github.com/software-mansion/react-native-screens/releases/tag/4.31.0"
@@ -1048,7 +1064,7 @@
           "publishedAt": "2025-04-21T09:15:06.135Z"
         }
       },
-      "weeklyDownloads": 32971712,
+      "weeklyDownloads": 32616635,
       "releaseNotes": {
         "kind": "changelog",
         "url": "https://github.com/react/react/blob/HEAD/compiler/CHANGELOG.md"
@@ -1117,7 +1133,7 @@
           "publishedAt": "2024-05-14T16:12:35.931Z"
         }
       },
-      "weeklyDownloads": 125889970,
+      "weeklyDownloads": 124436747,
       "releaseNotes": {
         "kind": "changelog",
         "url": "https://github.com/react/react/blob/HEAD/packages/eslint-plugin-react-hooks/CHANGELOG.md"
@@ -1152,7 +1168,7 @@
           "publishedAt": "2022-11-30T17:02:51.411Z"
         }
       },
-      "weeklyDownloads": 154735749,
+      "weeklyDownloads": 154129553,
       "releaseNotes": {
         "kind": "release",
         "url": "https://github.com/vitejs/vite-plugin-react/releases/tag/plugin-react%406.3.1"
@@ -1187,7 +1203,7 @@
           "publishedAt": "2018-12-14T18:29:05.851Z"
         }
       },
-      "weeklyDownloads": 399693,
+      "weeklyDownloads": 411995,
       "releaseNotes": {
         "kind": "changelog",
         "url": "https://github.com/react/react/blob/HEAD/packages/react-devtools/CHANGELOG.md"
@@ -1222,7 +1238,7 @@
           "publishedAt": "2023-02-16T22:51:01.618Z"
         }
       },
-      "weeklyDownloads": 108643560,
+      "weeklyDownloads": 107451932,
       "releaseNotes": {
         "kind": "release",
         "url": "https://github.com/testing-library/react-testing-library/releases/tag/v16.3.3"
@@ -1230,6 +1246,22 @@
     }
   },
   "recent": [
+    {
+      "name": "react-router",
+      "group": "routing-data",
+      "version": "8.5.4",
+      "publishedAt": "2026-12-09T19:28:14.228Z",
+      "bump": "patch",
+      "url": "https://github.com/remix-run/react-router/releases/tag/react-router%408.5.4"
+    },
+    {
+      "name": "react-native",
+      "group": "core",
+      "version": "0.89.0",
+      "publishedAt": "2026-12-09T15:09:40.769Z",
+      "bump": "major",
+      "url": "https://github.com/react/react-native/releases/tag/v0.89.0"
+    },
     {
       "name": "expo",
       "group": "frameworks",
@@ -1276,7 +1308,7 @@
       "version": "0.88.2",
       "publishedAt": "2026-12-07T14:55:31.298Z",
       "bump": "patch",
-      "url": "https://github.com/react/react-native/releases/tag/v0.88.2"
+      "url": "https://www.npmjs.com/package/react-native/v/0.88.2"
     },
     {
       "name": "next",
@@ -1524,7 +1556,7 @@
       "version": "8.5.3",
       "publishedAt": "2026-11-24T18:39:52.093Z",
       "bump": "patch",
-      "url": "https://github.com/remix-run/react-router/releases/tag/react-router%408.5.3"
+      "url": "https://www.npmjs.com/package/react-router/v/8.5.3"
     },
     {
       "name": "react-router",
@@ -1613,22 +1645,6 @@
       "publishedAt": "2026-11-18T17:32:55.487Z",
       "bump": "patch",
       "url": "https://www.npmjs.com/package/react-router/v/7.18.6"
-    },
-    {
-      "name": "react-router",
-      "group": "routing-data",
-      "version": "8.5.2",
-      "publishedAt": "2026-11-18T16:12:35.618Z",
-      "bump": "patch",
-      "url": "https://www.npmjs.com/package/react-router/v/8.5.2"
-    },
-    {
-      "name": "react-native-reanimated",
-      "group": "native",
-      "version": "4.7.2",
-      "publishedAt": "2026-11-17T14:47:31.943Z",
-      "bump": "patch",
-      "url": "https://www.npmjs.com/package/react-native-reanimated/v/4.7.2"
     }
   ]
 }
