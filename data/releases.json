@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11T15:19:27.208Z",
+  "updatedAt": "2026-12-12T09:43:19.843Z",
   "sources": [
     "https://registry.npmjs.org",
     "https://api.npmjs.org/downloads",
@@ -279,8 +279,8 @@
       "bump": "patch",
       "prereleases": [
         {
-          "version": "16.6.0-canary.15",
-          "publishedAt": "2026-12-11T13:36:24.213Z",
+          "version": "16.6.0-canary.16",
+          "publishedAt": "2026-12-12T00:17:04.615Z",
           "tags": [
             "canary"
           ]
@@ -292,8 +292,8 @@
           "publishedAt": "2026-12-07T13:04:29.195Z"
         },
         "canary": {
-          "version": "16.6.0-canary.15",
-          "publishedAt": "2026-12-11T13:36:24.213Z"
+          "version": "16.6.0-canary.16",
+          "publishedAt": "2026-12-12T00:17:04.615Z"
         },
         "rc": {
           "version": "16.5.0-rc.6",
@@ -316,18 +316,18 @@
       "npmUrl": "https://www.npmjs.com/package/expo",
       "repoUrl": "https://github.com/expo/expo",
       "latest": {
-        "version": "58.1.2",
-        "publishedAt": "2026-12-08T23:56:01.888Z"
+        "version": "58.1.3",
+        "publishedAt": "2026-12-12T00:46:12.971Z"
       },
       "previous": {
-        "version": "58.1.1",
-        "publishedAt": "2026-12-02T15:47:58.396Z"
+        "version": "58.1.2",
+        "publishedAt": "2026-12-08T23:56:01.888Z"
       },
       "bump": "patch",
       "prereleases": [
         {
-          "version": "59.0.0",
-          "publishedAt": "2026-12-09T22:27:37.919Z",
+          "version": "59.0.1",
+          "publishedAt": "2026-12-12T04:32:02.585Z",
           "tags": [
             "next"
           ]
@@ -335,12 +335,12 @@
       ],
       "distTags": {
         "latest": {
-          "version": "58.1.2",
-          "publishedAt": "2026-12-08T23:56:01.888Z"
+          "version": "58.1.3",
+          "publishedAt": "2026-12-12T00:46:12.971Z"
         },
         "next": {
-          "version": "59.0.0",
-          "publishedAt": "2026-12-09T22:27:37.919Z"
+          "version": "59.0.1",
+          "publishedAt": "2026-12-12T04:32:02.585Z"
         },
         "canary": {
           "version": "59.0.0-canary-20261202212253-0a54c1b2aa55839ae9b668e6412fa888ee8e7ac9",
@@ -350,7 +350,7 @@
       "weeklyDownloads": 18434624,
       "releaseNotes": {
         "kind": "release",
-        "url": "https://github.com/expo/expo/releases/tag/expo%4058.1.2"
+        "url": "https://github.com/expo/expo/releases/tag/expo%4058.1.3"
       }
     },
     "astro": {
@@ -359,19 +359,19 @@
       "npmUrl": "https://www.npmjs.com/package/astro",
       "repoUrl": "https://github.com/withastro/astro",
       "latest": {
+        "version": "7.5.1",
+        "publishedAt": "2026-12-11T17:10:16.107Z"
+      },
+      "previous": {
         "version": "7.5.0",
         "publishedAt": "2026-12-10T11:50:28.543Z"
       },
-      "previous": {
-        "version": "7.4.14",
-        "publishedAt": "2026-12-01T18:53:08.238Z"
-      },
-      "bump": "minor",
+      "bump": "patch",
       "prereleases": [],
       "distTags": {
         "latest": {
-          "version": "7.5.0",
-          "publishedAt": "2026-12-10T11:50:28.543Z"
+          "version": "7.5.1",
+          "publishedAt": "2026-12-11T17:10:16.107Z"
         },
         "rc": {
           "version": "3.0.0-rc.11",
@@ -389,7 +389,7 @@
       "weeklyDownloads": 13601815,
       "releaseNotes": {
         "kind": "release",
-        "url": "https://github.com/withastro/astro/releases/tag/astro%407.5.0"
+        "url": "https://github.com/withastro/astro/releases/tag/astro%407.5.1"
       }
     },
     "vite": {
@@ -581,19 +581,19 @@
       "npmUrl": "https://www.npmjs.com/package/@apollo/client",
       "repoUrl": "https://github.com/apollographql/apollo-client",
       "latest": {
-        "version": "4.3.10",
-        "publishedAt": "2026-12-10T18:13:55.047Z"
+        "version": "4.3.11",
+        "publishedAt": "2026-12-11T23:31:51.490Z"
       },
       "previous": {
-        "version": "4.3.9",
-        "publishedAt": "2026-12-03T01:54:11.928Z"
+        "version": "4.3.10",
+        "publishedAt": "2026-12-10T18:13:55.047Z"
       },
       "bump": "patch",
       "prereleases": [],
       "distTags": {
         "latest": {
-          "version": "4.3.10",
-          "publishedAt": "2026-12-10T18:13:55.047Z"
+          "version": "4.3.11",
+          "publishedAt": "2026-12-11T23:31:51.490Z"
         },
         "next": {
           "version": "4.4.0-alpha.2",
@@ -615,7 +615,7 @@
       "weeklyDownloads": 9391987,
       "releaseNotes": {
         "kind": "release",
-        "url": "https://github.com/apollographql/apollo-client/releases/tag/%40apollo/client%404.3.10"
+        "url": "https://github.com/apollographql/apollo-client/releases/tag/%40apollo/client%404.3.11"
       }
     },
     "zustand": {
@@ -1239,12 +1239,36 @@
   },
   "recent": [
     {
+      "name": "expo",
+      "group": "frameworks",
+      "version": "58.1.3",
+      "publishedAt": "2026-12-12T00:46:12.971Z",
+      "bump": "patch",
+      "url": "https://github.com/expo/expo/releases/tag/expo%4058.1.3"
+    },
+    {
+      "name": "@apollo/client",
+      "group": "routing-data",
+      "version": "4.3.11",
+      "publishedAt": "2026-12-11T23:31:51.490Z",
+      "bump": "patch",
+      "url": "https://github.com/apollographql/apollo-client/releases/tag/%40apollo/client%404.3.11"
+    },
+    {
+      "name": "astro",
+      "group": "frameworks",
+      "version": "7.5.1",
+      "publishedAt": "2026-12-11T17:10:16.107Z",
+      "bump": "patch",
+      "url": "https://github.com/withastro/astro/releases/tag/astro%407.5.1"
+    },
+    {
       "name": "@apollo/client",
       "group": "routing-data",
       "version": "4.3.10",
       "publishedAt": "2026-12-10T18:13:55.047Z",
       "bump": "patch",
-      "url": "https://github.com/apollographql/apollo-client/releases/tag/%40apollo/client%404.3.10"
+      "url": "https://www.npmjs.com/package/@apollo/client/v/4.3.10"
     },
     {
       "name": "astro",
@@ -1252,7 +1276,7 @@
       "version": "7.5.0",
       "publishedAt": "2026-12-10T11:50:28.543Z",
       "bump": "minor",
-      "url": "https://github.com/withastro/astro/releases/tag/astro%407.5.0"
+      "url": "https://www.npmjs.com/package/astro/v/7.5.0"
     },
     {
       "name": "react-router",
@@ -1276,7 +1300,7 @@
       "version": "58.1.2",
       "publishedAt": "2026-12-08T23:56:01.888Z",
       "bump": "patch",
-      "url": "https://github.com/expo/expo/releases/tag/expo%4058.1.2"
+      "url": "https://www.npmjs.com/package/expo/v/58.1.2"
     },
     {
       "name": "motion",
@@ -1613,30 +1637,6 @@
       "publishedAt": "2026-11-20T13:37:18.547Z",
       "bump": "patch",
       "url": "https://www.npmjs.com/package/@tanstack/react-query/v/5.108.2"
-    },
-    {
-      "name": "react-native-reanimated",
-      "group": "native",
-      "version": "4.8.0",
-      "publishedAt": "2026-11-19T16:27:23.430Z",
-      "bump": "minor",
-      "url": "https://www.npmjs.com/package/react-native-reanimated/v/4.8.0"
-    },
-    {
-      "name": "@tanstack/react-query",
-      "group": "routing-data",
-      "version": "5.108.1",
-      "publishedAt": "2026-11-19T14:03:03.906Z",
-      "bump": "patch",
-      "url": "https://www.npmjs.com/package/@tanstack/react-query/v/5.108.1"
-    },
-    {
-      "name": "@reduxjs/toolkit",
-      "group": "state",
-      "version": "2.15.0",
-      "publishedAt": "2026-11-18T19:48:46.949Z",
-      "bump": "minor",
-      "url": "https://www.npmjs.com/package/@reduxjs/toolkit/v/2.15.0"
     }
   ]
 }
