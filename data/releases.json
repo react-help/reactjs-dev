@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T14:05:52.143Z",
+  "updatedAt": "2026-12-16T08:40:38.934Z",
   "sources": [
     "https://registry.npmjs.org",
     "https://api.npmjs.org/downloads",
@@ -97,15 +97,15 @@
       "bump": "patch",
       "prereleases": [
         {
-          "version": "0.0.0-experimental-7e9ed6ee-20261214",
-          "publishedAt": "2026-12-14T16:25:00.743Z",
+          "version": "0.0.0-experimental-fa623797-20261215",
+          "publishedAt": "2026-12-15T16:25:59.230Z",
           "tags": [
             "experimental"
           ]
         },
         {
-          "version": "19.3.0-canary-7e9ed6ee-20261214",
-          "publishedAt": "2026-12-14T16:22:33.259Z",
+          "version": "19.3.0-canary-fa623797-20261215",
+          "publishedAt": "2026-12-15T16:23:28.720Z",
           "tags": [
             "canary"
           ]
@@ -121,12 +121,12 @@
           "publishedAt": "2026-05-08T16:43:16.457Z"
         },
         "canary": {
-          "version": "19.3.0-canary-7e9ed6ee-20261214",
-          "publishedAt": "2026-12-14T16:22:33.259Z"
+          "version": "19.3.0-canary-fa623797-20261215",
+          "publishedAt": "2026-12-15T16:23:28.720Z"
         },
         "experimental": {
-          "version": "0.0.0-experimental-7e9ed6ee-20261214",
-          "publishedAt": "2026-12-14T16:25:00.743Z"
+          "version": "0.0.0-experimental-fa623797-20261215",
+          "publishedAt": "2026-12-15T16:25:59.230Z"
         },
         "rc": {
           "version": "19.0.0-rc.1",
@@ -159,17 +159,17 @@
       "bump": "patch",
       "prereleases": [
         {
-          "version": "0.0.0-experimental-7e9ed6ee-20261214",
-          "publishedAt": "2026-12-14T16:27:15.335Z",
+          "version": "19.3.0-canary-fa623797-20261215",
+          "publishedAt": "2026-12-15T16:26:40.342Z",
           "tags": [
-            "experimental"
+            "canary"
           ]
         },
         {
-          "version": "19.3.0-canary-7e9ed6ee-20261214",
-          "publishedAt": "2026-12-14T16:23:14.632Z",
+          "version": "0.0.0-experimental-fa623797-20261215",
+          "publishedAt": "2026-12-15T16:25:45.560Z",
           "tags": [
-            "canary"
+            "experimental"
           ]
         }
       ],
@@ -183,12 +183,12 @@
           "publishedAt": "2026-05-08T16:43:27.237Z"
         },
         "canary": {
-          "version": "19.3.0-canary-7e9ed6ee-20261214",
-          "publishedAt": "2026-12-14T16:23:14.632Z"
+          "version": "19.3.0-canary-fa623797-20261215",
+          "publishedAt": "2026-12-15T16:26:40.342Z"
         },
         "experimental": {
-          "version": "0.0.0-experimental-7e9ed6ee-20261214",
-          "publishedAt": "2026-12-14T16:27:15.335Z"
+          "version": "0.0.0-experimental-fa623797-20261215",
+          "publishedAt": "2026-12-15T16:25:45.560Z"
         },
         "rc": {
           "version": "19.0.0-rc.1",
@@ -269,18 +269,18 @@
       "npmUrl": "https://www.npmjs.com/package/next",
       "repoUrl": "https://github.com/vercel/next.js",
       "latest": {
-        "version": "16.5.1",
-        "publishedAt": "2026-12-07T13:04:29.195Z"
+        "version": "16.5.2",
+        "publishedAt": "2026-12-15T18:55:01.941Z"
       },
       "previous": {
-        "version": "16.5.0",
-        "publishedAt": "2026-12-02T16:09:24.187Z"
+        "version": "16.5.1",
+        "publishedAt": "2026-12-07T13:04:29.195Z"
       },
       "bump": "patch",
       "prereleases": [
         {
-          "version": "16.6.0-canary.20",
-          "publishedAt": "2026-12-15T12:34:52.081Z",
+          "version": "16.6.0-canary.21",
+          "publishedAt": "2026-12-16T00:02:41.939Z",
           "tags": [
             "canary"
           ]
@@ -288,12 +288,12 @@
       ],
       "distTags": {
         "latest": {
-          "version": "16.5.1",
-          "publishedAt": "2026-12-07T13:04:29.195Z"
+          "version": "16.5.2",
+          "publishedAt": "2026-12-15T18:55:01.941Z"
         },
         "canary": {
-          "version": "16.6.0-canary.20",
-          "publishedAt": "2026-12-15T12:34:52.081Z"
+          "version": "16.6.0-canary.21",
+          "publishedAt": "2026-12-16T00:02:41.939Z"
         },
         "rc": {
           "version": "16.5.0-rc.6",
@@ -307,7 +307,7 @@
       "weeklyDownloads": 95293893,
       "releaseNotes": {
         "kind": "release",
-        "url": "https://github.com/vercel/next.js/releases/tag/v16.5.1"
+        "url": "https://github.com/vercel/next.js/releases/tag/v16.5.2"
       }
     },
     "expo": {
@@ -326,8 +326,8 @@
       "bump": "patch",
       "prereleases": [
         {
-          "version": "59.0.1",
-          "publishedAt": "2026-12-12T04:32:02.585Z",
+          "version": "59.0.2",
+          "publishedAt": "2026-12-16T04:20:30.619Z",
           "tags": [
             "next"
           ]
@@ -339,8 +339,8 @@
           "publishedAt": "2026-12-12T00:46:12.971Z"
         },
         "next": {
-          "version": "59.0.1",
-          "publishedAt": "2026-12-12T04:32:02.585Z"
+          "version": "59.0.2",
+          "publishedAt": "2026-12-16T04:20:30.619Z"
         },
         "canary": {
           "version": "59.0.0-canary-20261202212253-0a54c1b2aa55839ae9b668e6412fa888ee8e7ac9",
@@ -359,19 +359,19 @@
       "npmUrl": "https://www.npmjs.com/package/astro",
       "repoUrl": "https://github.com/withastro/astro",
       "latest": {
-        "version": "7.5.1",
-        "publishedAt": "2026-12-11T17:10:16.107Z"
+        "version": "7.5.2",
+        "publishedAt": "2026-12-15T18:52:28.692Z"
       },
       "previous": {
-        "version": "7.5.0",
-        "publishedAt": "2026-12-10T11:50:28.543Z"
+        "version": "7.5.1",
+        "publishedAt": "2026-12-11T17:10:16.107Z"
       },
       "bump": "patch",
       "prereleases": [],
       "distTags": {
         "latest": {
-          "version": "7.5.1",
-          "publishedAt": "2026-12-11T17:10:16.107Z"
+          "version": "7.5.2",
+          "publishedAt": "2026-12-15T18:52:28.692Z"
         },
         "rc": {
           "version": "3.0.0-rc.11",
@@ -389,7 +389,7 @@
       "weeklyDownloads": 13889296,
       "releaseNotes": {
         "kind": "release",
-        "url": "https://github.com/withastro/astro/releases/tag/astro%407.5.1"
+        "url": "https://github.com/withastro/astro/releases/tag/astro%407.5.2"
       }
     },
     "vite": {
@@ -589,15 +589,24 @@
         "publishedAt": "2026-12-10T18:13:55.047Z"
       },
       "bump": "patch",
-      "prereleases": [],
+      "prereleases": [
+        {
+          "version": "4.4.0-alpha.3",
+          "publishedAt": "2026-12-15T23:41:48.401Z",
+          "tags": [
+            "next",
+            "alpha"
+          ]
+        }
+      ],
       "distTags": {
         "latest": {
           "version": "4.3.11",
           "publishedAt": "2026-12-11T23:31:51.490Z"
         },
         "next": {
-          "version": "4.4.0-alpha.2",
-          "publishedAt": "2026-12-08T00:00:35.486Z"
+          "version": "4.4.0-alpha.3",
+          "publishedAt": "2026-12-15T23:41:48.401Z"
         },
         "rc": {
           "version": "4.3.0-rc.2",
@@ -608,8 +617,8 @@
           "publishedAt": "2025-12-23T13:10:00.365Z"
         },
         "alpha": {
-          "version": "4.4.0-alpha.2",
-          "publishedAt": "2026-12-08T00:00:35.486Z"
+          "version": "4.4.0-alpha.3",
+          "publishedAt": "2026-12-15T23:41:48.401Z"
         }
       },
       "weeklyDownloads": 9249899,
@@ -844,8 +853,8 @@
       "bump": "patch",
       "prereleases": [
         {
-          "version": "1.3.5-rc.1797185521737",
-          "publishedAt": "2026-12-13T18:15:53.718Z",
+          "version": "1.3.5-rc.1797349383344",
+          "publishedAt": "2026-12-15T15:45:30.830Z",
           "tags": [
             "next"
           ]
@@ -857,8 +866,8 @@
           "publishedAt": "2026-12-07T20:10:52.060Z"
         },
         "next": {
-          "version": "1.3.5-rc.1797185521737",
-          "publishedAt": "2026-12-13T18:15:53.718Z"
+          "version": "1.3.5-rc.1797349383344",
+          "publishedAt": "2026-12-15T15:45:30.830Z"
         }
       },
       "weeklyDownloads": 105625644,
@@ -916,15 +925,23 @@
         "publishedAt": "2026-11-15T15:57:32.835Z"
       },
       "bump": "patch",
-      "prereleases": [],
+      "prereleases": [
+        {
+          "version": "8.0.0-alpha.52",
+          "publishedAt": "2026-12-15T22:32:18.024Z",
+          "tags": [
+            "next"
+          ]
+        }
+      ],
       "distTags": {
         "latest": {
           "version": "7.5.3",
           "publishedAt": "2026-12-06T15:01:52.961Z"
         },
         "next": {
-          "version": "8.0.0-alpha.51",
-          "publishedAt": "2026-10-13T22:20:40.793Z"
+          "version": "8.0.0-alpha.52",
+          "publishedAt": "2026-12-15T22:32:18.024Z"
         }
       },
       "weeklyDownloads": 7452481,
@@ -1078,15 +1095,15 @@
       "bump": "patch",
       "prereleases": [
         {
-          "version": "0.0.0-experimental-7e9ed6ee-20261214",
-          "publishedAt": "2026-12-14T16:25:47.605Z",
+          "version": "0.0.0-experimental-fa623797-20261215",
+          "publishedAt": "2026-12-15T16:24:24.711Z",
           "tags": [
             "experimental"
           ]
         },
         {
-          "version": "7.1.1-canary-7e9ed6ee-20261214",
-          "publishedAt": "2026-12-14T16:21:49.805Z",
+          "version": "7.1.1-canary-fa623797-20261215",
+          "publishedAt": "2026-12-15T16:24:16.917Z",
           "tags": [
             "canary"
           ]
@@ -1109,12 +1126,12 @@
           "publishedAt": "2026-05-08T16:43:06.991Z"
         },
         "canary": {
-          "version": "7.1.1-canary-7e9ed6ee-20261214",
-          "publishedAt": "2026-12-14T16:21:49.805Z"
+          "version": "7.1.1-canary-fa623797-20261215",
+          "publishedAt": "2026-12-15T16:24:16.917Z"
         },
         "experimental": {
-          "version": "0.0.0-experimental-7e9ed6ee-20261214",
-          "publishedAt": "2026-12-14T16:25:47.605Z"
+          "version": "0.0.0-experimental-fa623797-20261215",
+          "publishedAt": "2026-12-15T16:24:24.711Z"
         },
         "rc": {
           "version": "6.0.0-rc.2",
@@ -1239,6 +1256,30 @@
   },
   "recent": [
     {
+      "name": "next",
+      "group": "frameworks",
+      "version": "15.5.31",
+      "publishedAt": "2026-12-15T21:16:00.724Z",
+      "bump": "patch",
+      "url": "https://www.npmjs.com/package/next/v/15.5.31"
+    },
+    {
+      "name": "next",
+      "group": "frameworks",
+      "version": "16.5.2",
+      "publishedAt": "2026-12-15T18:55:01.941Z",
+      "bump": "patch",
+      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.2"
+    },
+    {
+      "name": "astro",
+      "group": "frameworks",
+      "version": "7.5.2",
+      "publishedAt": "2026-12-15T18:52:28.692Z",
+      "bump": "patch",
+      "url": "https://github.com/withastro/astro/releases/tag/astro%407.5.2"
+    },
+    {
       "name": "react-native",
       "group": "core",
       "version": "0.89.1",
@@ -1332,7 +1373,7 @@
       "version": "7.5.1",
       "publishedAt": "2026-12-11T17:10:16.107Z",
       "bump": "patch",
-      "url": "https://github.com/withastro/astro/releases/tag/astro%407.5.1"
+      "url": "https://www.npmjs.com/package/astro/v/7.5.1"
     },
     {
       "name": "@apollo/client",
@@ -1420,7 +1461,7 @@
       "version": "16.5.1",
       "publishedAt": "2026-12-07T13:04:29.195Z",
       "bump": "patch",
-      "url": "https://github.com/vercel/next.js/releases/tag/v16.5.1"
+      "url": "https://www.npmjs.com/package/next/v/16.5.1"
     },
     {
       "name": "@radix-ui/react-dialog",
@@ -1613,30 +1654,6 @@
       "publishedAt": "2026-11-25T08:36:27.227Z",
       "bump": "patch",
       "url": "https://www.npmjs.com/package/@types/react/v/19.3.2"
-    },
-    {
-      "name": "@types/react",
-      "group": "core",
-      "version": "19.3.1",
-      "publishedAt": "2026-11-24T19:05:12.656Z",
-      "bump": "patch",
-      "url": "https://www.npmjs.com/package/@types/react/v/19.3.1"
-    },
-    {
-      "name": "@types/react",
-      "group": "core",
-      "version": "16.14.71",
-      "publishedAt": "2026-11-24T19:04:22.185Z",
-      "bump": "patch",
-      "url": "https://www.npmjs.com/package/@types/react/v/16.14.71"
-    },
-    {
-      "name": "@types/react",
-      "group": "core",
-      "version": "18.3.32",
-      "publishedAt": "2026-11-24T19:04:18.046Z",
-      "bump": "patch",
-      "url": "https://www.npmjs.com/package/@types/react/v/18.3.32"
     }
   ]
 }
