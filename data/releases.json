@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T22:08:10.562Z",
+  "updatedAt": "2026-12-19T05:24:43.809Z",
   "sources": [
     "https://registry.npmjs.org",
     "https://api.npmjs.org/downloads",
@@ -279,8 +279,8 @@
       "bump": "patch",
       "prereleases": [
         {
-          "version": "16.6.0-canary.25",
-          "publishedAt": "2026-12-18T00:11:42.117Z",
+          "version": "16.6.0-canary.26",
+          "publishedAt": "2026-12-18T23:57:25.734Z",
           "tags": [
             "canary"
           ]
@@ -292,8 +292,8 @@
           "publishedAt": "2026-12-17T05:48:56.883Z"
         },
         "canary": {
-          "version": "16.6.0-canary.25",
-          "publishedAt": "2026-12-18T00:11:42.117Z"
+          "version": "16.6.0-canary.26",
+          "publishedAt": "2026-12-18T23:57:25.734Z"
         },
         "rc": {
           "version": "16.5.0-rc.6",
@@ -748,27 +748,35 @@
       "npmUrl": "https://www.npmjs.com/package/react-hook-form",
       "repoUrl": "https://github.com/react-hook-form/react-hook-form",
       "latest": {
+        "version": "7.94.0",
+        "publishedAt": "2026-12-18T23:00:04.799Z"
+      },
+      "previous": {
         "version": "7.93.0",
         "publishedAt": "2026-12-05T23:51:51.381Z"
       },
-      "previous": {
-        "version": "7.92.0",
-        "publishedAt": "2026-11-11T10:45:48.202Z"
-      },
       "bump": "minor",
-      "prereleases": [],
+      "prereleases": [
+        {
+          "version": "8.0.0-beta.6",
+          "publishedAt": "2026-12-19T00:06:17.518Z",
+          "tags": [
+            "beta"
+          ]
+        }
+      ],
       "distTags": {
         "latest": {
-          "version": "7.93.0",
-          "publishedAt": "2026-12-05T23:51:51.381Z"
+          "version": "7.94.0",
+          "publishedAt": "2026-12-18T23:00:04.799Z"
         },
         "next": {
           "version": "7.60.0-next.0",
           "publishedAt": "2025-07-01T08:35:12.863Z"
         },
         "beta": {
-          "version": "8.0.0-beta.5",
-          "publishedAt": "2026-10-23T22:00:12.375Z"
+          "version": "8.0.0-beta.6",
+          "publishedAt": "2026-12-19T00:06:17.518Z"
         },
         "alpha": {
           "version": "8.0.0-alpha.5",
@@ -778,7 +786,7 @@
       "weeklyDownloads": 71578100,
       "releaseNotes": {
         "kind": "release",
-        "url": "https://github.com/react-hook-form/react-hook-form/releases/tag/v7.93.0"
+        "url": "https://github.com/react-hook-form/react-hook-form/releases/tag/v7.94.0"
       }
     },
     "motion": {
@@ -1227,6 +1235,14 @@
   },
   "recent": [
     {
+      "name": "react-hook-form",
+      "group": "forms-ui",
+      "version": "7.94.0",
+      "publishedAt": "2026-12-18T23:00:04.799Z",
+      "bump": "minor",
+      "url": "https://github.com/react-hook-form/react-hook-form/releases/tag/v7.94.0"
+    },
+    {
       "name": "@tanstack/react-query",
       "group": "routing-data",
       "version": "5.108.9",
@@ -1544,7 +1560,7 @@
       "version": "7.93.0",
       "publishedAt": "2026-12-05T23:51:51.381Z",
       "bump": "minor",
-      "url": "https://github.com/react-hook-form/react-hook-form/releases/tag/v7.93.0"
+      "url": "https://www.npmjs.com/package/react-hook-form/v/7.93.0"
     },
     {
       "name": "@tanstack/react-router",
@@ -1617,14 +1633,6 @@
       "publishedAt": "2026-12-02T16:09:24.187Z",
       "bump": "minor",
       "url": "https://www.npmjs.com/package/next/v/16.5.0"
-    },
-    {
-      "name": "expo",
-      "group": "frameworks",
-      "version": "58.1.1",
-      "publishedAt": "2026-12-02T15:47:58.396Z",
-      "bump": "patch",
-      "url": "https://www.npmjs.com/package/expo/v/58.1.1"
     }
   ]
 }
