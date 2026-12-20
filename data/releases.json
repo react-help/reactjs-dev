@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T12:26:37.927Z",
+  "updatedAt": "2026-12-20T05:14:46.818Z",
   "sources": [
     "https://registry.npmjs.org",
     "https://api.npmjs.org/downloads",
@@ -279,8 +279,8 @@
       "bump": "patch",
       "prereleases": [
         {
-          "version": "16.6.0-canary.26",
-          "publishedAt": "2026-12-18T23:57:25.734Z",
+          "version": "16.6.0-canary.27",
+          "publishedAt": "2026-12-19T23:52:58.952Z",
           "tags": [
             "canary"
           ]
@@ -292,8 +292,8 @@
           "publishedAt": "2026-12-17T05:48:56.883Z"
         },
         "canary": {
-          "version": "16.6.0-canary.26",
-          "publishedAt": "2026-12-18T23:57:25.734Z"
+          "version": "16.6.0-canary.27",
+          "publishedAt": "2026-12-19T23:52:58.952Z"
         },
         "rc": {
           "version": "16.5.0-rc.6",
