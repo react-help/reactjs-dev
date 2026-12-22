@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T15:41:20.757Z",
+  "updatedAt": "2026-12-22T00:45:28.060Z",
   "sources": [
     "https://registry.npmjs.org",
     "https://api.npmjs.org/downloads",
@@ -359,19 +359,19 @@
       "npmUrl": "https://www.npmjs.com/package/astro",
       "repoUrl": "https://github.com/withastro/astro",
       "latest": {
-        "version": "7.5.2",
-        "publishedAt": "2026-12-15T18:52:28.692Z"
+        "version": "7.5.3",
+        "publishedAt": "2026-12-21T21:27:44.643Z"
       },
       "previous": {
-        "version": "7.5.1",
-        "publishedAt": "2026-12-11T17:10:16.107Z"
+        "version": "7.5.2",
+        "publishedAt": "2026-12-15T18:52:28.692Z"
       },
       "bump": "patch",
       "prereleases": [],
       "distTags": {
         "latest": {
-          "version": "7.5.2",
-          "publishedAt": "2026-12-15T18:52:28.692Z"
+          "version": "7.5.3",
+          "publishedAt": "2026-12-21T21:27:44.643Z"
         },
         "rc": {
           "version": "3.0.0-rc.11",
@@ -389,7 +389,7 @@
       "weeklyDownloads": 14175141,
       "releaseNotes": {
         "kind": "release",
-        "url": "https://github.com/withastro/astro/releases/tag/astro%407.5.2"
+        "url": "https://github.com/withastro/astro/releases/tag/astro%407.5.3"
       }
     },
     "vite": {
@@ -904,29 +904,37 @@
       "npmUrl": "https://www.npmjs.com/package/@react-navigation/native",
       "repoUrl": "https://github.com/react-navigation/react-navigation",
       "latest": {
+        "version": "7.5.5",
+        "publishedAt": "2026-12-21T21:13:46.248Z"
+      },
+      "previous": {
         "version": "7.5.4",
         "publishedAt": "2026-12-16T22:39:31.022Z"
       },
-      "previous": {
-        "version": "7.5.3",
-        "publishedAt": "2026-12-06T15:01:52.961Z"
-      },
       "bump": "patch",
-      "prereleases": [],
+      "prereleases": [
+        {
+          "version": "8.0.0-alpha.53",
+          "publishedAt": "2026-12-21T21:15:35.190Z",
+          "tags": [
+            "next"
+          ]
+        }
+      ],
       "distTags": {
         "latest": {
-          "version": "7.5.4",
-          "publishedAt": "2026-12-16T22:39:31.022Z"
+          "version": "7.5.5",
+          "publishedAt": "2026-12-21T21:13:46.248Z"
         },
         "next": {
-          "version": "8.0.0-alpha.52",
-          "publishedAt": "2026-12-15T22:32:18.024Z"
+          "version": "8.0.0-alpha.53",
+          "publishedAt": "2026-12-21T21:15:35.190Z"
         }
       },
       "weeklyDownloads": 7178584,
       "releaseNotes": {
         "kind": "release",
-        "url": "https://github.com/react-navigation/react-navigation/releases/tag/%40react-navigation/native%407.5.4"
+        "url": "https://github.com/react-navigation/react-navigation/releases/tag/%40react-navigation/native%407.5.5"
       }
     },
     "react-native-reanimated": {
@@ -1235,6 +1243,22 @@
   },
   "recent": [
     {
+      "name": "astro",
+      "group": "frameworks",
+      "version": "7.5.3",
+      "publishedAt": "2026-12-21T21:27:44.643Z",
+      "bump": "patch",
+      "url": "https://github.com/withastro/astro/releases/tag/astro%407.5.3"
+    },
+    {
+      "name": "@react-navigation/native",
+      "group": "native",
+      "version": "7.5.5",
+      "publishedAt": "2026-12-21T21:13:46.248Z",
+      "bump": "patch",
+      "url": "https://github.com/react-navigation/react-navigation/releases/tag/%40react-navigation/native%407.5.5"
+    },
+    {
       "name": "vite",
       "group": "frameworks",
       "version": "8.4.5",
@@ -1296,7 +1320,7 @@
       "version": "7.5.4",
       "publishedAt": "2026-12-16T22:39:31.022Z",
       "bump": "patch",
-      "url": "https://github.com/react-navigation/react-navigation/releases/tag/%40react-navigation/native%407.5.4"
+      "url": "https://www.npmjs.com/package/@react-navigation/native/v/7.5.4"
     },
     {
       "name": "expo",
@@ -1352,7 +1376,7 @@
       "version": "7.5.2",
       "publishedAt": "2026-12-15T18:52:28.692Z",
       "bump": "patch",
-      "url": "https://github.com/withastro/astro/releases/tag/astro%407.5.2"
+      "url": "https://www.npmjs.com/package/astro/v/7.5.2"
     },
     {
       "name": "react-native",
@@ -1617,22 +1641,6 @@
       "publishedAt": "2026-12-04T13:16:29.143Z",
       "bump": "major",
       "url": "https://www.npmjs.com/package/motion/v/15.0.0"
-    },
-    {
-      "name": "react-native-reanimated",
-      "group": "native",
-      "version": "4.8.1",
-      "publishedAt": "2026-12-04T10:47:25.080Z",
-      "bump": "patch",
-      "url": "https://github.com/software-mansion/react-native-reanimated/releases/tag/4.8.1"
-    },
-    {
-      "name": "@apollo/client",
-      "group": "routing-data",
-      "version": "4.3.9",
-      "publishedAt": "2026-12-03T01:54:11.928Z",
-      "bump": "patch",
-      "url": "https://www.npmjs.com/package/@apollo/client/v/4.3.9"
     }
   ]
 }
