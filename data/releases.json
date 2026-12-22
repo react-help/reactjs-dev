@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T14:17:06.317Z",
+  "updatedAt": "2026-12-22T23:14:54.607Z",
   "sources": [
     "https://registry.npmjs.org",
     "https://api.npmjs.org/downloads",
@@ -97,15 +97,15 @@
       "bump": "patch",
       "prereleases": [
         {
-          "version": "0.0.0-experimental-ad68f00c-20261219",
-          "publishedAt": "2026-12-18T16:21:13.006Z",
+          "version": "0.0.0-experimental-0572957b-20261221",
+          "publishedAt": "2026-12-22T16:21:54.837Z",
           "tags": [
             "experimental"
           ]
         },
         {
-          "version": "19.3.0-canary-ad68f00c-20261219",
-          "publishedAt": "2026-12-18T16:18:16.994Z",
+          "version": "19.3.0-canary-0572957b-20261221",
+          "publishedAt": "2026-12-22T16:18:32.159Z",
           "tags": [
             "canary"
           ]
@@ -121,12 +121,12 @@
           "publishedAt": "2026-05-08T16:43:16.457Z"
         },
         "canary": {
-          "version": "19.3.0-canary-ad68f00c-20261219",
-          "publishedAt": "2026-12-18T16:18:16.994Z"
+          "version": "19.3.0-canary-0572957b-20261221",
+          "publishedAt": "2026-12-22T16:18:32.159Z"
         },
         "experimental": {
-          "version": "0.0.0-experimental-ad68f00c-20261219",
-          "publishedAt": "2026-12-18T16:21:13.006Z"
+          "version": "0.0.0-experimental-0572957b-20261221",
+          "publishedAt": "2026-12-22T16:21:54.837Z"
         },
         "rc": {
           "version": "19.0.0-rc.1",
@@ -159,15 +159,15 @@
       "bump": "patch",
       "prereleases": [
         {
-          "version": "0.0.0-experimental-ad68f00c-20261219",
-          "publishedAt": "2026-12-18T16:21:25.169Z",
+          "version": "0.0.0-experimental-0572957b-20261221",
+          "publishedAt": "2026-12-22T16:22:07.061Z",
           "tags": [
             "experimental"
           ]
         },
         {
-          "version": "19.3.0-canary-ad68f00c-20261219",
-          "publishedAt": "2026-12-18T16:19:59.210Z",
+          "version": "19.3.0-canary-0572957b-20261221",
+          "publishedAt": "2026-12-22T16:20:44.197Z",
           "tags": [
             "canary"
           ]
@@ -183,12 +183,12 @@
           "publishedAt": "2026-05-08T16:43:27.237Z"
         },
         "canary": {
-          "version": "19.3.0-canary-ad68f00c-20261219",
-          "publishedAt": "2026-12-18T16:19:59.210Z"
+          "version": "19.3.0-canary-0572957b-20261221",
+          "publishedAt": "2026-12-22T16:20:44.197Z"
         },
         "experimental": {
-          "version": "0.0.0-experimental-ad68f00c-20261219",
-          "publishedAt": "2026-12-18T16:21:25.169Z"
+          "version": "0.0.0-experimental-0572957b-20261221",
+          "publishedAt": "2026-12-22T16:22:07.061Z"
         },
         "rc": {
           "version": "19.0.0-rc.1",
@@ -279,8 +279,8 @@
       "bump": "patch",
       "prereleases": [
         {
-          "version": "16.6.0-canary.30",
-          "publishedAt": "2026-12-22T13:22:01.365Z",
+          "version": "16.6.0-canary.31",
+          "publishedAt": "2026-12-22T21:19:48.715Z",
           "tags": [
             "canary"
           ]
@@ -292,8 +292,8 @@
           "publishedAt": "2026-12-17T05:48:56.883Z"
         },
         "canary": {
-          "version": "16.6.0-canary.30",
-          "publishedAt": "2026-12-22T13:22:01.365Z"
+          "version": "16.6.0-canary.31",
+          "publishedAt": "2026-12-22T21:19:48.715Z"
         },
         "rc": {
           "version": "16.5.0-rc.6",
@@ -316,27 +316,19 @@
       "npmUrl": "https://www.npmjs.com/package/expo",
       "repoUrl": "https://github.com/expo/expo",
       "latest": {
+        "version": "58.1.5",
+        "publishedAt": "2026-12-22T20:03:18.003Z"
+      },
+      "previous": {
         "version": "58.1.4",
         "publishedAt": "2026-12-16T19:39:27.908Z"
       },
-      "previous": {
-        "version": "58.1.3",
-        "publishedAt": "2026-12-12T00:46:12.971Z"
-      },
       "bump": "patch",
-      "prereleases": [
-        {
-          "version": "59.0.6",
-          "publishedAt": "2026-12-22T03:26:59.157Z",
-          "tags": [
-            "next"
-          ]
-        }
-      ],
+      "prereleases": [],
       "distTags": {
         "latest": {
-          "version": "58.1.4",
-          "publishedAt": "2026-12-16T19:39:27.908Z"
+          "version": "58.1.5",
+          "publishedAt": "2026-12-22T20:03:18.003Z"
         },
         "next": {
           "version": "59.0.6",
@@ -350,7 +342,7 @@
       "weeklyDownloads": 18687122,
       "releaseNotes": {
         "kind": "release",
-        "url": "https://github.com/expo/expo/releases/tag/expo%4058.1.4"
+        "url": "https://github.com/expo/expo/releases/tag/expo%4058.1.5"
       }
     },
     "astro": {
@@ -651,19 +643,19 @@
       "npmUrl": "https://www.npmjs.com/package/@reduxjs/toolkit",
       "repoUrl": "https://github.com/reduxjs/redux-toolkit",
       "latest": {
-        "version": "2.16.0",
-        "publishedAt": "2026-11-29T22:19:00.091Z"
+        "version": "2.17.0",
+        "publishedAt": "2026-12-22T23:04:49.942Z"
       },
       "previous": {
-        "version": "2.15.0",
-        "publishedAt": "2026-11-18T19:48:46.949Z"
+        "version": "2.16.0",
+        "publishedAt": "2026-11-29T22:19:00.091Z"
       },
       "bump": "minor",
       "prereleases": [],
       "distTags": {
         "latest": {
-          "version": "2.16.0",
-          "publishedAt": "2026-11-29T22:19:00.091Z"
+          "version": "2.17.0",
+          "publishedAt": "2026-12-22T23:04:49.942Z"
         },
         "next": {
           "version": "2.0.0-rc.3",
@@ -685,7 +677,7 @@
       "weeklyDownloads": 55497722,
       "releaseNotes": {
         "kind": "release",
-        "url": "https://github.com/reduxjs/redux-toolkit/releases/tag/v2.16.0"
+        "url": "https://github.com/reduxjs/redux-toolkit/releases/tag/v2.17.0"
       }
     },
     "jotai": {
@@ -846,15 +838,23 @@
         "publishedAt": "2026-12-16T19:21:34.923Z"
       },
       "bump": "patch",
-      "prereleases": [],
+      "prereleases": [
+        {
+          "version": "1.3.7-rc.1797959652756",
+          "publishedAt": "2026-12-22T17:18:49.198Z",
+          "tags": [
+            "next"
+          ]
+        }
+      ],
       "distTags": {
         "latest": {
           "version": "1.3.6",
           "publishedAt": "2026-12-17T23:30:19.096Z"
         },
         "next": {
-          "version": "1.3.6-rc.1797523679318",
-          "publishedAt": "2026-12-17T16:11:04.054Z"
+          "version": "1.3.7-rc.1797959652756",
+          "publishedAt": "2026-12-22T17:18:49.198Z"
         }
       },
       "weeklyDownloads": 104469704,
@@ -1082,15 +1082,15 @@
       "bump": "patch",
       "prereleases": [
         {
-          "version": "0.0.0-experimental-ad68f00c-20261219",
-          "publishedAt": "2026-12-18T16:18:07.849Z",
+          "version": "0.0.0-experimental-0572957b-20261221",
+          "publishedAt": "2026-12-22T16:22:44.980Z",
           "tags": [
             "experimental"
           ]
         },
         {
-          "version": "7.1.1-canary-ad68f00c-20261219",
-          "publishedAt": "2026-12-18T16:16:43.852Z",
+          "version": "7.1.1-canary-0572957b-20261221",
+          "publishedAt": "2026-12-22T16:20:22.227Z",
           "tags": [
             "canary"
           ]
@@ -1113,12 +1113,12 @@
           "publishedAt": "2026-05-08T16:43:06.991Z"
         },
         "canary": {
-          "version": "7.1.1-canary-ad68f00c-20261219",
-          "publishedAt": "2026-12-18T16:16:43.852Z"
+          "version": "7.1.1-canary-0572957b-20261221",
+          "publishedAt": "2026-12-22T16:20:22.227Z"
         },
         "experimental": {
-          "version": "0.0.0-experimental-ad68f00c-20261219",
-          "publishedAt": "2026-12-18T16:18:07.849Z"
+          "version": "0.0.0-experimental-0572957b-20261221",
+          "publishedAt": "2026-12-22T16:22:44.980Z"
         },
         "rc": {
           "version": "6.0.0-rc.2",
@@ -1243,6 +1243,22 @@
   },
   "recent": [
     {
+      "name": "@reduxjs/toolkit",
+      "group": "state",
+      "version": "2.17.0",
+      "publishedAt": "2026-12-22T23:04:49.942Z",
+      "bump": "minor",
+      "url": "https://github.com/reduxjs/redux-toolkit/releases/tag/v2.17.0"
+    },
+    {
+      "name": "expo",
+      "group": "frameworks",
+      "version": "58.1.5",
+      "publishedAt": "2026-12-22T20:03:18.003Z",
+      "bump": "patch",
+      "url": "https://github.com/expo/expo/releases/tag/expo%4058.1.5"
+    },
+    {
       "name": "@vitejs/plugin-react",
       "group": "tooling",
       "version": "6.4.0",
@@ -1352,7 +1368,7 @@
       "version": "58.1.4",
       "publishedAt": "2026-12-16T19:39:27.908Z",
       "bump": "patch",
-      "url": "https://github.com/expo/expo/releases/tag/expo%4058.1.4"
+      "url": "https://www.npmjs.com/package/expo/v/58.1.4"
     },
     {
       "name": "@radix-ui/react-dialog",
@@ -1625,22 +1641,6 @@
       "publishedAt": "2026-12-05T18:59:55.230Z",
       "bump": "minor",
       "url": "https://github.com/TanStack/router/releases/tag/%40tanstack/react-router%401.171.0"
-    },
-    {
-      "name": "@tanstack/react-query",
-      "group": "routing-data",
-      "version": "5.108.5",
-      "publishedAt": "2026-12-05T12:00:41.182Z",
-      "bump": "patch",
-      "url": "https://www.npmjs.com/package/@tanstack/react-query/v/5.108.5"
-    },
-    {
-      "name": "@radix-ui/react-dialog",
-      "group": "forms-ui",
-      "version": "1.3.2",
-      "publishedAt": "2026-12-04T21:47:16.898Z",
-      "bump": "patch",
-      "url": "https://www.npmjs.com/package/@radix-ui/react-dialog/v/1.3.2"
     }
   ]
 }
