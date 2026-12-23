@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T13:58:51.393Z",
+  "updatedAt": "2026-12-23T23:10:34.583Z",
   "sources": [
     "https://registry.npmjs.org",
     "https://api.npmjs.org/downloads",
@@ -279,8 +279,8 @@
       "bump": "patch",
       "prereleases": [
         {
-          "version": "16.6.0-canary.32",
-          "publishedAt": "2026-12-23T08:20:18.968Z",
+          "version": "16.6.0-canary.34",
+          "publishedAt": "2026-12-23T18:25:20.390Z",
           "tags": [
             "canary"
           ]
@@ -292,8 +292,8 @@
           "publishedAt": "2026-12-17T05:48:56.883Z"
         },
         "canary": {
-          "version": "16.6.0-canary.32",
-          "publishedAt": "2026-12-23T08:20:18.968Z"
+          "version": "16.6.0-canary.34",
+          "publishedAt": "2026-12-23T18:25:20.390Z"
         },
         "rc": {
           "version": "16.5.0-rc.6",
@@ -503,19 +503,19 @@
       "npmUrl": "https://www.npmjs.com/package/@tanstack/react-router",
       "repoUrl": "https://github.com/TanStack/router",
       "latest": {
-        "version": "1.171.0",
-        "publishedAt": "2026-12-05T18:59:55.230Z"
+        "version": "1.172.1",
+        "publishedAt": "2026-12-23T18:20:01.488Z"
       },
       "previous": {
-        "version": "1.170.46",
-        "publishedAt": "2026-10-22T20:10:14.318Z"
+        "version": "1.172.0",
+        "publishedAt": "2026-12-23T14:19:22.845Z"
       },
-      "bump": "minor",
+      "bump": "patch",
       "prereleases": [],
       "distTags": {
         "latest": {
-          "version": "1.171.0",
-          "publishedAt": "2026-12-05T18:59:55.230Z"
+          "version": "1.172.1",
+          "publishedAt": "2026-12-23T18:20:01.488Z"
         },
         "beta": {
           "version": "0.0.1-beta.286",
@@ -529,7 +529,7 @@
       "weeklyDownloads": 34192028,
       "releaseNotes": {
         "kind": "release",
-        "url": "https://github.com/TanStack/router/releases/tag/%40tanstack/react-router%401.171.0"
+        "url": "https://github.com/TanStack/router/releases/tag/%40tanstack/react-router%401.172.1"
       }
     },
     "swr": {
@@ -1251,6 +1251,22 @@
   },
   "recent": [
     {
+      "name": "@tanstack/react-router",
+      "group": "routing-data",
+      "version": "1.172.1",
+      "publishedAt": "2026-12-23T18:20:01.488Z",
+      "bump": "patch",
+      "url": "https://github.com/TanStack/router/releases/tag/%40tanstack/react-router%401.172.1"
+    },
+    {
+      "name": "@tanstack/react-router",
+      "group": "routing-data",
+      "version": "1.172.0",
+      "publishedAt": "2026-12-23T14:19:22.845Z",
+      "bump": "minor",
+      "url": "https://www.npmjs.com/package/@tanstack/react-router/v/1.172.0"
+    },
+    {
       "name": "react-native-reanimated",
       "group": "native",
       "version": "4.9.0",
@@ -1633,22 +1649,6 @@
       "publishedAt": "2026-12-06T22:39:29.144Z",
       "bump": "patch",
       "url": "https://www.npmjs.com/package/@radix-ui/react-dialog/v/1.3.3"
-    },
-    {
-      "name": "@react-navigation/native",
-      "group": "native",
-      "version": "7.5.3",
-      "publishedAt": "2026-12-06T15:01:52.961Z",
-      "bump": "patch",
-      "url": "https://www.npmjs.com/package/@react-navigation/native/v/7.5.3"
-    },
-    {
-      "name": "@tanstack/react-query",
-      "group": "routing-data",
-      "version": "5.108.6",
-      "publishedAt": "2026-12-06T10:27:50.033Z",
-      "bump": "patch",
-      "url": "https://www.npmjs.com/package/@tanstack/react-query/v/5.108.6"
     }
   ]
 }
