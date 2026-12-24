@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T23:10:34.583Z",
+  "updatedAt": "2026-12-24T06:19:10.480Z",
   "sources": [
     "https://registry.npmjs.org",
     "https://api.npmjs.org/downloads",
@@ -398,19 +398,19 @@
       "npmUrl": "https://www.npmjs.com/package/vite",
       "repoUrl": "https://github.com/vitejs/vite",
       "latest": {
-        "version": "8.4.5",
-        "publishedAt": "2026-12-21T08:26:27.367Z"
+        "version": "8.4.6",
+        "publishedAt": "2026-12-24T05:15:29.329Z"
       },
       "previous": {
-        "version": "8.4.4",
-        "publishedAt": "2026-12-15T11:32:38.322Z"
+        "version": "8.4.5",
+        "publishedAt": "2026-12-21T08:26:27.367Z"
       },
       "bump": "patch",
       "prereleases": [],
       "distTags": {
         "latest": {
-          "version": "8.4.5",
-          "publishedAt": "2026-12-21T08:26:27.367Z"
+          "version": "8.4.6",
+          "publishedAt": "2026-12-24T05:15:29.329Z"
         },
         "beta": {
           "version": "8.4.0-beta.2",
@@ -424,7 +424,7 @@
       "weeklyDownloads": 322923788,
       "releaseNotes": {
         "kind": "release",
-        "url": "https://github.com/vitejs/vite/releases/tag/v8.4.5"
+        "url": "https://github.com/vitejs/vite/releases/tag/v8.4.6"
       }
     },
     "react-router": {
@@ -848,8 +848,8 @@
       "bump": "patch",
       "prereleases": [
         {
-          "version": "1.3.7-rc.1797995447049",
-          "publishedAt": "2026-12-23T03:13:59.828Z",
+          "version": "1.3.7-rc.1798071517449",
+          "publishedAt": "2026-12-24T00:22:30.012Z",
           "tags": [
             "next"
           ]
@@ -861,8 +861,8 @@
           "publishedAt": "2026-12-17T23:30:19.096Z"
         },
         "next": {
-          "version": "1.3.7-rc.1797995447049",
-          "publishedAt": "2026-12-23T03:13:59.828Z"
+          "version": "1.3.7-rc.1798071517449",
+          "publishedAt": "2026-12-24T00:22:30.012Z"
         }
       },
       "weeklyDownloads": 105735854,
@@ -1251,6 +1251,14 @@
   },
   "recent": [
     {
+      "name": "vite",
+      "group": "frameworks",
+      "version": "8.4.6",
+      "publishedAt": "2026-12-24T05:15:29.329Z",
+      "bump": "patch",
+      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.6"
+    },
+    {
       "name": "@tanstack/react-router",
       "group": "routing-data",
       "version": "1.172.1",
@@ -1344,7 +1352,7 @@
       "version": "8.4.5",
       "publishedAt": "2026-12-21T08:26:27.367Z",
       "bump": "patch",
-      "url": "https://github.com/vitejs/vite/releases/tag/v8.4.5"
+      "url": "https://www.npmjs.com/package/vite/v/8.4.5"
     },
     {
       "name": "react-hook-form",
@@ -1641,14 +1649,6 @@
       "publishedAt": "2026-12-07T13:04:29.195Z",
       "bump": "patch",
       "url": "https://www.npmjs.com/package/next/v/16.5.1"
-    },
-    {
-      "name": "@radix-ui/react-dialog",
-      "group": "forms-ui",
-      "version": "1.3.3",
-      "publishedAt": "2026-12-06T22:39:29.144Z",
-      "bump": "patch",
-      "url": "https://www.npmjs.com/package/@radix-ui/react-dialog/v/1.3.3"
     }
   ]
 }
