@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-27T13:32:53.419Z",
+  "updatedAt": "2026-12-27T22:25:32.241Z",
   "sources": [
     "https://registry.npmjs.org",
     "https://api.npmjs.org/downloads",
@@ -472,19 +472,19 @@
       "npmUrl": "https://www.npmjs.com/package/@tanstack/react-query",
       "repoUrl": "https://github.com/TanStack/query",
       "latest": {
+        "version": "5.109.0",
+        "publishedAt": "2026-12-27T20:30:29.657Z"
+      },
+      "previous": {
         "version": "5.108.11",
         "publishedAt": "2026-12-27T07:49:35.854Z"
       },
-      "previous": {
-        "version": "5.108.10",
-        "publishedAt": "2026-12-25T18:57:14.236Z"
-      },
-      "bump": "patch",
+      "bump": "minor",
       "prereleases": [],
       "distTags": {
         "latest": {
-          "version": "5.108.11",
-          "publishedAt": "2026-12-27T07:49:35.854Z"
+          "version": "5.109.0",
+          "publishedAt": "2026-12-27T20:30:29.657Z"
         },
         "rc": {
           "version": "5.0.0-rc.16",
@@ -502,7 +502,7 @@
       "weeklyDownloads": 94666754,
       "releaseNotes": {
         "kind": "release",
-        "url": "https://github.com/TanStack/query/releases/tag/%40tanstack/react-query%405.108.11"
+        "url": "https://github.com/TanStack/query/releases/tag/%40tanstack/react-query%405.109.0"
       }
     },
     "@tanstack/react-router": {
@@ -1253,10 +1253,18 @@
     {
       "name": "@tanstack/react-query",
       "group": "routing-data",
+      "version": "5.109.0",
+      "publishedAt": "2026-12-27T20:30:29.657Z",
+      "bump": "minor",
+      "url": "https://github.com/TanStack/query/releases/tag/%40tanstack/react-query%405.109.0"
+    },
+    {
+      "name": "@tanstack/react-query",
+      "group": "routing-data",
       "version": "5.108.11",
       "publishedAt": "2026-12-27T07:49:35.854Z",
       "bump": "patch",
-      "url": "https://github.com/TanStack/query/releases/tag/%40tanstack/react-query%405.108.11"
+      "url": "https://www.npmjs.com/package/@tanstack/react-query/v/5.108.11"
     },
     {
       "name": "@radix-ui/react-dialog",
@@ -1641,14 +1649,6 @@
       "publishedAt": "2026-12-08T10:15:52.514Z",
       "bump": "patch",
       "url": "https://www.npmjs.com/package/motion/v/15.0.2"
-    },
-    {
-      "name": "@tanstack/react-query",
-      "group": "routing-data",
-      "version": "5.108.7",
-      "publishedAt": "2026-12-08T08:32:09.611Z",
-      "bump": "patch",
-      "url": "https://www.npmjs.com/package/@tanstack/react-query/v/5.108.7"
     }
   ]
 }
