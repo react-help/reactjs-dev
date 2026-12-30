@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29T20:06:10.418Z",
+  "updatedAt": "2026-12-30T06:44:33.623Z",
   "sources": [
     "https://registry.npmjs.org",
     "https://api.npmjs.org/downloads",
@@ -279,8 +279,8 @@
       "bump": "patch",
       "prereleases": [
         {
-          "version": "16.6.0-canary.39",
-          "publishedAt": "2026-12-28T23:56:43.674Z",
+          "version": "16.6.0-canary.40",
+          "publishedAt": "2026-12-29T23:55:14.268Z",
           "tags": [
             "canary"
           ]
@@ -292,8 +292,8 @@
           "publishedAt": "2026-12-17T05:48:56.883Z"
         },
         "canary": {
-          "version": "16.6.0-canary.39",
-          "publishedAt": "2026-12-28T23:56:43.674Z"
+          "version": "16.6.0-canary.40",
+          "publishedAt": "2026-12-29T23:55:14.268Z"
         },
         "rc": {
           "version": "16.5.0-rc.6",
@@ -359,19 +359,19 @@
       "npmUrl": "https://www.npmjs.com/package/astro",
       "repoUrl": "https://github.com/withastro/astro",
       "latest": {
-        "version": "7.5.4",
-        "publishedAt": "2026-12-28T22:17:03.348Z"
+        "version": "7.5.5",
+        "publishedAt": "2026-12-29T21:57:30.491Z"
       },
       "previous": {
-        "version": "7.5.3",
-        "publishedAt": "2026-12-21T21:27:44.643Z"
+        "version": "7.5.4",
+        "publishedAt": "2026-12-28T22:17:03.348Z"
       },
       "bump": "patch",
       "prereleases": [],
       "distTags": {
         "latest": {
-          "version": "7.5.4",
-          "publishedAt": "2026-12-28T22:17:03.348Z"
+          "version": "7.5.5",
+          "publishedAt": "2026-12-29T21:57:30.491Z"
         },
         "rc": {
           "version": "3.0.0-rc.11",
@@ -389,7 +389,7 @@
       "weeklyDownloads": 15273846,
       "releaseNotes": {
         "kind": "release",
-        "url": "https://github.com/withastro/astro/releases/tag/astro%407.5.4"
+        "url": "https://github.com/withastro/astro/releases/tag/astro%407.5.5"
       }
     },
     "vite": {
@@ -1253,10 +1253,18 @@
     {
       "name": "astro",
       "group": "frameworks",
+      "version": "7.5.5",
+      "publishedAt": "2026-12-29T21:57:30.491Z",
+      "bump": "patch",
+      "url": "https://github.com/withastro/astro/releases/tag/astro%407.5.5"
+    },
+    {
+      "name": "astro",
+      "group": "frameworks",
       "version": "7.5.4",
       "publishedAt": "2026-12-28T22:17:03.348Z",
       "bump": "patch",
-      "url": "https://github.com/withastro/astro/releases/tag/astro%407.5.4"
+      "url": "https://www.npmjs.com/package/astro/v/7.5.4"
     },
     {
       "name": "@tanstack/react-query",
@@ -1641,14 +1649,6 @@
       "publishedAt": "2026-12-09T15:09:40.769Z",
       "bump": "major",
       "url": "https://www.npmjs.com/package/react-native/v/0.89.0"
-    },
-    {
-      "name": "expo",
-      "group": "frameworks",
-      "version": "58.1.2",
-      "publishedAt": "2026-12-08T23:56:01.888Z",
-      "bump": "patch",
-      "url": "https://www.npmjs.com/package/expo/v/58.1.2"
     }
   ]
 }
