@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T19:57:16.960Z",
+  "updatedAt": "2027-01-01T07:09:09.183Z",
   "sources": [
     "https://registry.npmjs.org",
     "https://api.npmjs.org/downloads",
@@ -279,8 +279,8 @@
       "bump": "patch",
       "prereleases": [
         {
-          "version": "16.6.0-canary.41",
-          "publishedAt": "2026-12-30T23:54:59.910Z",
+          "version": "16.6.0-canary.42",
+          "publishedAt": "2026-12-31T23:54:40.004Z",
           "tags": [
             "canary"
           ]
@@ -292,8 +292,8 @@
           "publishedAt": "2026-12-17T05:48:56.883Z"
         },
         "canary": {
-          "version": "16.6.0-canary.41",
-          "publishedAt": "2026-12-30T23:54:59.910Z"
+          "version": "16.6.0-canary.42",
+          "publishedAt": "2026-12-31T23:54:40.004Z"
         },
         "rc": {
           "version": "16.5.0-rc.6",
@@ -359,19 +359,19 @@
       "npmUrl": "https://www.npmjs.com/package/astro",
       "repoUrl": "https://github.com/withastro/astro",
       "latest": {
-        "version": "7.5.7",
-        "publishedAt": "2026-12-31T18:08:28.869Z"
+        "version": "7.5.8",
+        "publishedAt": "2026-12-31T22:34:28.486Z"
       },
       "previous": {
-        "version": "7.5.6",
-        "publishedAt": "2026-12-31T15:46:20.862Z"
+        "version": "7.5.7",
+        "publishedAt": "2026-12-31T18:08:28.869Z"
       },
       "bump": "patch",
       "prereleases": [],
       "distTags": {
         "latest": {
-          "version": "7.5.7",
-          "publishedAt": "2026-12-31T18:08:28.869Z"
+          "version": "7.5.8",
+          "publishedAt": "2026-12-31T22:34:28.486Z"
         },
         "rc": {
           "version": "3.0.0-rc.11",
@@ -389,7 +389,7 @@
       "weeklyDownloads": 14425411,
       "releaseNotes": {
         "kind": "release",
-        "url": "https://github.com/withastro/astro/releases/tag/astro%407.5.7"
+        "url": "https://github.com/withastro/astro/releases/tag/astro%407.5.8"
       }
     },
     "vite": {
@@ -702,25 +702,25 @@
       "npmUrl": "https://www.npmjs.com/package/jotai",
       "repoUrl": "https://github.com/pmndrs/jotai",
       "latest": {
-        "version": "3.1.1",
-        "publishedAt": "2026-12-22T10:09:05.919Z"
+        "version": "3.1.2",
+        "publishedAt": "2027-01-01T04:19:33.507Z"
       },
       "previous": {
-        "version": "3.1.0",
-        "publishedAt": "2026-12-01T12:44:51.042Z"
+        "version": "3.1.1",
+        "publishedAt": "2026-12-22T10:09:05.919Z"
       },
       "bump": "patch",
       "prereleases": [],
       "distTags": {
         "latest": {
-          "version": "3.1.1",
-          "publishedAt": "2026-12-22T10:09:05.919Z"
+          "version": "3.1.2",
+          "publishedAt": "2027-01-01T04:19:33.507Z"
         }
       },
       "weeklyDownloads": 9301663,
       "releaseNotes": {
         "kind": "release",
-        "url": "https://github.com/pmndrs/jotai/releases/tag/v3.1.1"
+        "url": "https://github.com/pmndrs/jotai/releases/tag/v3.1.2"
       }
     },
     "valtio": {
@@ -756,18 +756,18 @@
       "npmUrl": "https://www.npmjs.com/package/react-hook-form",
       "repoUrl": "https://github.com/react-hook-form/react-hook-form",
       "latest": {
-        "version": "7.94.0",
-        "publishedAt": "2026-12-18T23:00:04.799Z"
+        "version": "7.95.0",
+        "publishedAt": "2026-12-31T22:48:57.769Z"
       },
       "previous": {
-        "version": "7.93.0",
-        "publishedAt": "2026-12-05T23:51:51.381Z"
+        "version": "7.94.0",
+        "publishedAt": "2026-12-18T23:00:04.799Z"
       },
       "bump": "minor",
       "prereleases": [
         {
-          "version": "8.0.0-beta.6",
-          "publishedAt": "2026-12-19T00:06:17.518Z",
+          "version": "8.0.0-beta.7",
+          "publishedAt": "2026-12-31T23:20:24.235Z",
           "tags": [
             "beta"
           ]
@@ -775,16 +775,16 @@
       ],
       "distTags": {
         "latest": {
-          "version": "7.94.0",
-          "publishedAt": "2026-12-18T23:00:04.799Z"
+          "version": "7.95.0",
+          "publishedAt": "2026-12-31T22:48:57.769Z"
         },
         "next": {
           "version": "7.60.0-next.0",
           "publishedAt": "2025-07-01T08:35:12.863Z"
         },
         "beta": {
-          "version": "8.0.0-beta.6",
-          "publishedAt": "2026-12-19T00:06:17.518Z"
+          "version": "8.0.0-beta.7",
+          "publishedAt": "2026-12-31T23:20:24.235Z"
         },
         "alpha": {
           "version": "8.0.0-alpha.5",
@@ -794,7 +794,7 @@
       "weeklyDownloads": 60915867,
       "releaseNotes": {
         "kind": "release",
-        "url": "https://github.com/react-hook-form/react-hook-form/releases/tag/v7.94.0"
+        "url": "https://github.com/react-hook-form/react-hook-form/releases/tag/v7.95.0"
       }
     },
     "motion": {
@@ -1251,12 +1251,36 @@
   },
   "recent": [
     {
+      "name": "jotai",
+      "group": "state",
+      "version": "3.1.2",
+      "publishedAt": "2027-01-01T04:19:33.507Z",
+      "bump": "patch",
+      "url": "https://github.com/pmndrs/jotai/releases/tag/v3.1.2"
+    },
+    {
+      "name": "react-hook-form",
+      "group": "forms-ui",
+      "version": "7.95.0",
+      "publishedAt": "2026-12-31T22:48:57.769Z",
+      "bump": "minor",
+      "url": "https://github.com/react-hook-form/react-hook-form/releases/tag/v7.95.0"
+    },
+    {
+      "name": "astro",
+      "group": "frameworks",
+      "version": "7.5.8",
+      "publishedAt": "2026-12-31T22:34:28.486Z",
+      "bump": "patch",
+      "url": "https://github.com/withastro/astro/releases/tag/astro%407.5.8"
+    },
+    {
       "name": "astro",
       "group": "frameworks",
       "version": "7.5.7",
       "publishedAt": "2026-12-31T18:08:28.869Z",
       "bump": "patch",
-      "url": "https://github.com/withastro/astro/releases/tag/astro%407.5.7"
+      "url": "https://www.npmjs.com/package/astro/v/7.5.7"
     },
     {
       "name": "astro",
@@ -1408,7 +1432,7 @@
       "version": "3.1.1",
       "publishedAt": "2026-12-22T10:09:05.919Z",
       "bump": "patch",
-      "url": "https://github.com/pmndrs/jotai/releases/tag/v3.1.1"
+      "url": "https://www.npmjs.com/package/jotai/v/3.1.1"
     },
     {
       "name": "zustand",
@@ -1448,7 +1472,7 @@
       "version": "7.94.0",
       "publishedAt": "2026-12-18T23:00:04.799Z",
       "bump": "minor",
-      "url": "https://github.com/react-hook-form/react-hook-form/releases/tag/v7.94.0"
+      "url": "https://www.npmjs.com/package/react-hook-form/v/7.94.0"
     },
     {
       "name": "@tanstack/react-query",
@@ -1625,30 +1649,6 @@
       "publishedAt": "2026-12-14T09:25:51.959Z",
       "bump": "patch",
       "url": "https://www.npmjs.com/package/vite/v/8.4.3"
-    },
-    {
-      "name": "expo",
-      "group": "frameworks",
-      "version": "58.1.3",
-      "publishedAt": "2026-12-12T00:46:12.971Z",
-      "bump": "patch",
-      "url": "https://www.npmjs.com/package/expo/v/58.1.3"
-    },
-    {
-      "name": "@apollo/client",
-      "group": "routing-data",
-      "version": "4.3.11",
-      "publishedAt": "2026-12-11T23:31:51.490Z",
-      "bump": "patch",
-      "url": "https://www.npmjs.com/package/@apollo/client/v/4.3.11"
-    },
-    {
-      "name": "astro",
-      "group": "frameworks",
-      "version": "7.5.1",
-      "publishedAt": "2026-12-11T17:10:16.107Z",
-      "bump": "patch",
-      "url": "https://www.npmjs.com/package/astro/v/7.5.1"
     }
   ]
 }
